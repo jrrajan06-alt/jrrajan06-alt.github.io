@@ -56,11 +56,15 @@ h1,h2,h3,h4{margin:0;font-family:var(--head)}
 .numbers{background:var(--band);border-bottom:1px solid var(--ink)}
 .numbers .wrap{padding-top:36px;padding-bottom:36px}
 .numbers h2{font-family:var(--label);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
-.stats{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--ink)}
-.stat{padding:22px 22px 22px 0;border-bottom:1px solid var(--rule)}
-.stat:not(:nth-child(6n+1)){padding-left:22px;border-left:1px solid var(--rule)}
-.stat b{display:block;font-family:var(--head);font-size:44px;font-weight:800;line-height:1.1;color:var(--red)}
-.stat span{display:block;margin-top:6px;font-size:15px;line-height:1.45}
+.stats-main{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.stat-big{padding:26px 24px 28px 0}
+.stat-big:not(:first-child){padding-left:24px;border-left:1px solid var(--rule)}
+.stat-big b{display:block;font-family:var(--head);font-size:64px;font-weight:800;line-height:1;color:var(--red);font-variant-numeric:lining-nums tabular-nums}
+.stat-big span{display:block;margin-top:12px;font-size:16px;line-height:1.45}
+.stats-more{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:20px}
+.stat-sm{background:var(--paper);border:1px solid var(--rule);padding:14px 16px;display:flex;align-items:baseline;gap:12px}
+.stat-sm b{flex:0 0 auto;min-width:56px;font-family:var(--head);font-size:26px;font-weight:800;line-height:1.1;color:var(--red);font-variant-numeric:lining-nums tabular-nums}
+.stat-sm span{font-size:14px;line-height:1.4}
 
 .section{padding-top:48px}
 .sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-top:3px solid var(--ink);padding-top:10px;margin-bottom:24px}
@@ -93,16 +97,19 @@ footer .motto{margin-top:8px;font-family:var(--label);font-size:12px;font-weight
   .sec-body{grid-template-columns:1fr}
   .sec-lead{padding-right:0;border-right:0;padding-bottom:16px;border-bottom:1px solid var(--rule)}
   .sec-list{padding-left:0}
-  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .stat{padding-left:0!important;border-left:0!important;padding-right:16px}
-  .stat:nth-child(even){padding-left:16px!important;border-left:1px solid var(--rule)!important}
+  .stats-main{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat-big{padding-left:0!important;border-left:0!important;padding-right:16px}
+  .stat-big:nth-child(even){padding-left:16px!important;border-left:1px solid var(--rule)!important}
+  .stat-big:nth-child(-n+2){border-bottom:1px solid var(--rule)}
+  .stats-more{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:640px){
   :root{--pad:20px}
   .sec-list{grid-template-columns:1fr}
   .topbar nav{gap:14px;flex-wrap:wrap}
   .secnav .wrap{justify-content:flex-start;gap:16px;overflow-x:auto;flex-wrap:nowrap;white-space:nowrap}
-  .stat b{font-size:34px}
+  .stat-big b{font-size:40px}
+  .stats-more{grid-template-columns:1fr}
 }
 
 .about{border-bottom:1px solid var(--ink)}
@@ -149,13 +156,31 @@ footer .motto{margin-top:8px;font-family:var(--label);font-size:12px;font-weight
 .about .facts-box .fb:nth-last-child(-n+2){border-bottom:0}
 @media (max-width:1000px){.about .mybuilds{border-left:0;padding-left:0;border-top:1px solid var(--ink);padding-top:20px}}
 @media (max-width:640px){.about .facts-box{grid-template-columns:1fr}.about .facts-box .fb:nth-last-child(2){border-bottom:1px solid var(--rule)}}
+
+.podcasts{border-bottom:1px solid var(--ink)}
+.podcasts .wrap{padding-top:40px;padding-bottom:40px}
+.podcasts h2{font-family:var(--label);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+.podcasts .series{font-size:30px;font-weight:800;line-height:1.15;margin:0}
+.podcasts .intro{margin:8px 0 20px;font-size:17px;color:#333;max-width:760px}
+.pod-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;border-top:1px solid var(--ink)}
+.pod{display:block;position:relative;padding:20px 0}
+.pod:not(:first-child)::before{content:"";position:absolute;top:0;bottom:0;left:-20px;border-left:1px solid var(--rule)}
+.pod h3{font-size:19px;font-weight:700;line-height:1.3;margin-top:14px}
+.pod .vid{position:relative;aspect-ratio:16/9;background:#000;border:1px solid var(--rule)}
+.pod .vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.pod .more:hover{text-decoration:underline}
+@media (max-width:1000px){
+  .pod-grid{grid-template-columns:1fr}
+  .pod{border-bottom:1px solid var(--rule)}
+  .pod::before{display:none}
+}
 </style>
 </head>
 <body>
 
 <div class="topbar"><div class="wrap">
   
-  <nav><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#builds">Builds</a><a href="resume.pdf">Resume</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/janani-rangarajan-98102213b" target="_blank" rel="noopener">LinkedIn</a></nav>
+  <nav><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#builds">Builds</a><a href="#podcasts">Podcasts</a><a href="resume.pdf">Resume</a><a href="#contact">Contact</a><a href="https://www.linkedin.com/in/janani-rangarajan-98102213b" target="_blank" rel="noopener">LinkedIn</a></nav>
 </div></div>
 
 <header class="masthead wrap">
@@ -173,7 +198,7 @@ footer .motto{margin-top:8px;font-family:var(--label);font-size:12px;font-weight
         <h1>I am a full-stack strategic PMM focussed on business and revenue outcomes</h1>
         <p class="deck">Product marketer with 9+ years across CCaaS, Conversational AI, Voice AI, AI Agents, Banking, Government, Healthcare, Hospitality, HR Tech, Telcos, BPOs, Fintech, Climate tech, Edtech, and RFP and Proposal Tech. Experience scaling enterprise AI and CCaaS products from $10M to $125M across JAPAC, Europe, ME, and NA.</p>
         <div class="btns"><a class="btn primary" href="#portfolio">See portfolio</a><a class="btn secondary" href="resume.pdf">Download resume</a></div>
-        <div class="byline">By <b>Janani Rangarajan</b> · 3x founding PMM · Uniphore, Genesys, Xoxoday, and startups · Open to relocation/hybrid, Abu Dhabi, UAE</div>
+        <div class="byline">By <b>Janani Rangarajan</b> · 3x founding PMM · Uniphore, Genesys, Xoxoday, and startups · Open to relocation</div>
       </div>
       <aside class="side">
         <div class="side-title">Top stories</div>
@@ -186,19 +211,21 @@ footer .motto{margin-top:8px;font-family:var(--label);font-size:12px;font-weight
 
   <section class="numbers"><div class="wrap">
     <h2>By the numbers</h2>
-    <div class="stats">
-      <div class="stat"><b>15+</b><span>Analyst report mentions: Gartner, Forrester, IDC, Everest, Opus</span></div>
-      <div class="stat"><b>2</b><span>Acquisitions led to by our PMM team's market research</span></div>
-      <div class="stat"><b>400+</b><span>Sales and BDR team members on the enablement program I built</span></div>
-      <div class="stat"><b>3x</b><span>Founding PMM, building the function from scratch</span></div>
-      <div class="stat"><b>1x</b><span>Unicorn: senior product marketing manager at Uniphore</span></div>
-      <div class="stat"><b>&gt;25%</b><span>Faster enterprise deal velocity from my positioning, enablement, and CI work</span></div>
-      <div class="stat"><b>$100M+</b><span>Revenue closed from launches and GTM programs I worked on, plus $500M in pipeline influenced</span></div>
-      <div class="stat"><b>6</b><span>At-risk enterprise customers retained through a shift to consumption pricing</span></div>
-      <div class="stat"><b>20</b><span>Industries I've worked across</span></div>
-      <div class="stat"><b>30</b><span>Customers on the Xoxoday (Plum) advocacy board I created, plus a 5-enterprise regional board at Uniphore</span></div>
-      <div class="stat"><b>5</b><span>Geographies: NA, Europe, ME, APAC (Asia and ANZ)</span></div>
-      <div class="stat"><b>100%</b><span>Sales adoption of a CI program I restructured</span></div>
+    <div class="stats-main">
+      <div class="stat-big"><b>$100M+</b><span>Revenue closed from launches and GTM programs I worked on, plus $500M in pipeline influenced</span></div>
+      <div class="stat-big"><b>15+</b><span>Analyst report mentions: Gartner, Forrester, IDC, Everest, Opus</span></div>
+      <div class="stat-big"><b>400+</b><span>Sales and BDR team members on the enablement program I built</span></div>
+      <div class="stat-big"><b>&gt;25%</b><span>Faster enterprise deal velocity from my positioning, enablement, and CI work</span></div>
+    </div>
+    <div class="stats-more">
+      <div class="stat-sm"><b>2</b><span>Acquisitions led to by our PMM team's market research</span></div>
+      <div class="stat-sm"><b>3x</b><span>Founding PMM, building the function from scratch</span></div>
+      <div class="stat-sm"><b>1x</b><span>Unicorn: senior product marketing manager at Uniphore</span></div>
+      <div class="stat-sm"><b>6</b><span>At-risk enterprise customers retained through a shift to consumption pricing</span></div>
+      <div class="stat-sm"><b>20</b><span>Industries I've worked across</span></div>
+      <div class="stat-sm"><b>30</b><span>Customers on the Xoxoday (Plum) advocacy board I created, plus a 5-enterprise regional board at Uniphore</span></div>
+      <div class="stat-sm"><b>5</b><span>Geographies: NA, Europe, ME, APAC (Asia and ANZ)</span></div>
+      <div class="stat-sm"><b>100%</b><span>Sales adoption of a CI program I restructured</span></div>
     </div>
   </div></section>
 
@@ -219,7 +246,16 @@ footer .motto{margin-top:8px;font-family:var(--label);font-size:12px;font-weight
     </div>
   </div></section>
 
-  
+  <section class="podcasts" id="podcasts"><div class="wrap">
+    <h2>Podcasts hosted</h2>
+    <h3 class="series">CI Perspectives</h3>
+    <p class="intro">Hosted with the Product Marketing Alliance (PMA). The series is a view of what competitive intelligence looks like, and how it scales, in different organizations.</p>
+    <div class="pod-grid">
+      <div class="pod"><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/R2-I2gBlo8s?start=120" title="Scaling competitive intelligence as a one-person team, with Kelly Farrell" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><h3>Scaling competitive intelligence as a one-person team, with Kelly Farrell</h3><a class="more" href="https://www.youtube.com/watch?v=R2-I2gBlo8s&amp;t=120s" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+      <div class="pod"><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/PYwMT4iY3sc?list=PLjfvbTrDm0MD3UuBzoBso4j_2OJw3cJmw" title="Spotting market moments: The PMM skill that wins deals" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><h3>Spotting market moments: The PMM skill that wins deals</h3><a class="more" href="https://www.youtube.com/watch?v=PYwMT4iY3sc&amp;list=PLjfvbTrDm0MD3UuBzoBso4j_2OJw3cJmw" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+      <div class="pod"><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/HD1O2KXdadY" title="Competitive Claims, Battle Card Strategy, and CI at Scale, with Mindy Regnell" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><h3>Competitive Claims, Battle Card Strategy, and CI at Scale, with Mindy Regnell</h3><a class="more" href="https://www.youtube.com/watch?v=HD1O2KXdadY" target="_blank" rel="noopener">Watch on YouTube ↗</a></div>
+    </div>
+  </div></section>
 
   <div class="wrap" id="portfolio">
   <section class="section" id="product-launch-and-positioning">
