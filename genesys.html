@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Genesys | Janani Rangarajan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0B0C10; --panel:#15161C; --card:#1C1D24; --slot:#2A2C35; --line:#1E2028; --text:#F3F3F5; --soft:#D9DAE0; --muted:#A9ABB5; --amber:#F5B83D; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Outfit, system-ui, sans-serif; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1240px; margin:0 auto; padding:0 32px; }
+  nav { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; min-height:68px; }
+  nav .name { font-weight:600; font-size:17px; }
+  nav .links { display:flex; gap:22px; flex-wrap:wrap; font-size:14px; color:#C5C6CE; }
+  nav .links a { display:inline-flex; align-items:center; min-height:44px; }
+  nav .links .on { color:var(--amber); }
+  .hero { position:relative; background:#121319; border-bottom:1px solid var(--line); overflow:hidden; }
+  .hero .media { position:absolute; top:0; right:0; bottom:0; width:46%; background:var(--slot); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:#9EA1AC; font-size:13px; }
+  .hero .media::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, #121319 0%, rgba(18,19,25,0.55) 18%, rgba(18,19,25,0) 45%); }
+  .hero .inner { position:relative; padding:48px 32px 44px; max-width:1240px; margin:0 auto; }
+  .hero .copy { max-width:56%; }
+  .crumb { font-size:13px; color:var(--muted); margin-bottom:18px; }
+  .hero h1 { font-size:clamp(34px, 4.6vw, 56px); font-weight:600; letter-spacing:-0.03em; line-height:1.02; margin:16px 0 12px; }
+  .meta { font-size:15px; color:#C5C6CE; margin-bottom:16px; }
+  .hero p { font-size:17px; line-height:1.6; color:var(--soft); margin:0 0 24px; }
+  .btn { display:inline-flex; align-items:center; min-height:48px; padding:0 24px; border-radius:6px; background:var(--text); color:var(--bg); font-weight:600; font-size:15px; }
+  main { padding:36px 0 64px; display:flex; flex-direction:column; gap:40px; }
+  h2 { font-size:21px; font-weight:600; margin:0 0 14px; }
+  .stats { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:12px; }
+  .stat { background:var(--card); border-radius:10px; padding:18px; }
+  .stat b { display:block; font-size:clamp(20px, 2.2vw, 28px); font-weight:600; color:var(--amber); letter-spacing:-0.01em; }
+  .stat span { display:block; font-size:14px; color:#C5C6CE; margin-top:6px; line-height:1.4; }
+  .row { display:flex; gap:14px; overflow-x:auto; padding-bottom:8px; }
+  .card { flex:0 0 280px; background:var(--card); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; }
+  .card:hover { outline:2px solid var(--text); }
+  .thumb { aspect-ratio:16/9; background:var(--slot); display:flex; align-items:center; justify-content:center; font-size:12px; color:#9EA1AC; }
+  .card .body { padding:14px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .card .res { font-size:18px; font-weight:600; color:var(--amber); }
+  .card .t { font-size:15px; line-height:1.4; flex:1; }
+  .card .go { font-size:13px; color:var(--muted); }
+  .clients { display:flex; flex-wrap:wrap; gap:12px; }
+  .client { background:var(--card); border-radius:10px; padding:14px 18px; font-size:14px; color:#C5C6CE; display:flex; align-items:center; gap:10px; }
+  .client .pm { font-weight:600; font-size:17px; color:#FF5A1F; }
+  .client small { color:var(--muted); font-size:12px; }
+  .media-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; }
+  .media-grid figure { margin:0; background:var(--card); border-radius:10px; overflow:hidden; }
+  .media-grid img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top left; }
+  .media-grid figcaption { padding:12px 14px; font-size:14px; color:#C5C6CE; }
+  .orgs { display:flex; gap:12px; overflow-x:auto; padding-bottom:8px; }
+  .org { flex:0 0 190px; aspect-ratio:16/10; border-radius:10px; padding:14px; display:flex; flex-direction:column; justify-content:space-between; color:#0B0C10; }
+  .org .lg { font-size:11px; font-weight:600; opacity:.65; }
+  .org .nm { font-size:17px; font-weight:600; line-height:1.15; }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:14px; color:var(--muted); }
+  footer .l { display:flex; gap:20px; }
+  .note { position:fixed; bottom:16px; right:16px; background:#F5B83D; color:#0B0C10; font-size:12px; font-weight:600; padding:6px 12px; border-radius:999px; }
+  @media (max-width: 760px) {
+    .hero .media { position:relative; width:100%; height:200px; }
+    .hero .media::before { display:none; }
+    .hero .copy { max-width:100%; }
+    .stats { grid-template-columns:repeat(2, minmax(0,1fr)); }
+    .media-grid { grid-template-columns:1fr; }
+  }
+
+  .org .lg-img { height:26px; width:auto; max-width:75%; object-fit:contain; object-position:left; align-self:flex-start; }
+  .badge { display:inline-block; font-size:11px; font-weight:600; background:#F5B83D; color:#0B0C10; border-radius:999px; padding:2px 8px; margin-left:6px; vertical-align:2px; }
+
+  .stats { grid-template-columns:repeat(5, minmax(0,1fr)); }
+  @media (max-width: 760px) { .stats { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="name" href="index.html">Janani Rangarajan</a>
+    <div class="links">
+      <a href="index.html">Home</a><a class="on" href="index.html#experience">Experience</a><a href="index.html#impact">Impact</a><a href="index.html#extras">Podcasts and AI builds</a><a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="media" aria-hidden="true" style="background:#121319 url(assets/img/def0b24226e3.png) center/cover no-repeat"></div>
+  <div class="inner">
+    <div class="copy">
+      <div class="crumb"><a href="index.html#experience">Experience</a> › Genesys</div>
+      <img src="assets/img/0931962ce7d6.svg" alt="Genesys logo" style="height:34px;width:auto;display:block">
+      <h1>Genesys</h1>
+      <div class="meta">Senior Marketing Manager, India and Asia · Aug 2024 – May 2025 · CCaaS and AI</div>
+      <p>India and Asia owner for positioning and marketing contact centre automation (voice bots, voice and chat agents, and agent orchestration) for enterprise customers. My GTM focus was on strategic partners, developer marketing and analyst relations.</p>
+      <a class="btn" href="#case-studies">View case studies</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="kr">
+    <h2 id="kr">Key results</h2>
+    <div class="stats">
+      <div class="stat"><b>$10M → $80M</b><span>Asia and India revenue, helped scale</span></div>
+      <div class="stat"><b>$50M</b><span>Pipeline in 3 quarters from localized positioning and partner marketing</span></div>
+      <div class="stat"><b>10,000+</b><span>Developers onboarded in APAC</span></div>
+      <div class="stat"><b>Leader</b><span>Gartner Magic Quadrant (11th year running) and Forrester Wave for CCaaS, 2025</span></div>
+      <div class="stat"><b>10% → 20%</b><span>Funnel conversion from field and digital processes</span></div>
+    </div>
+  </section>
+
+  <section id="case-studies" aria-labelledby="cs">
+    <h2 id="cs">Case studies</h2>
+    <div class="row">
+      <a class="card" href="positioning-genesys-bpo.html"><div class="thumb" style="background:#EFE9E1 url(assets/img/bcbe357011a2.jpg) center/cover no-repeat"></div><div class="body"><span class="res">$7M BPO pipeline in 3 months</span><span class="t">Localized positioning for BPOs in Asia</span><span class="go">Read case study →</span></div></a>
+      <a class="card" href="ar-genesys.html"><div class="thumb" style="background:#16171D"><svg width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Genesys named a Leader in the 2025 Gartner Magic Quadrant for CCaaS and the Forrester Wave for CCaaS Platforms, Q2 2025">
+  <rect width="640" height="360" fill="#16171D"/>
+  <g font-family="Outfit, Arial, sans-serif">
+    <g transform="translate(40 50)">
+      <rect width="250" height="250" rx="14" fill="#1F2028"/>
+      <line x1="125" y1="20" x2="125" y2="230" stroke="#3A3C46" stroke-width="1.5"/>
+      <line x1="20" y1="125" x2="230" y2="125" stroke="#3A3C46" stroke-width="1.5"/>
+      <rect x="127" y="22" width="101" height="101" rx="6" fill="#F5B83D" fill-opacity="0.12"/>
+      <text x="177" y="44" font-size="11" font-weight="600" fill="#F5B83D" text-anchor="middle">LEADER</text>
+      <g fill="#4A4D58">
+        <circle cx="70" cy="80" r="5"/><circle cx="95" cy="160" r="5"/><circle cx="60" cy="190" r="5"/><circle cx="160" cy="175" r="5"/><circle cx="150" cy="100" r="5"/>
+      </g>
+      <circle cx="196" cy="66" r="13" fill="#F5B83D" fill-opacity="0.25"/>
+      <circle cx="196" cy="66" r="7" fill="#F5B83D"/>
+      <text x="20" y="246" font-size="10" fill="#6B6E78">Illustrative, not the Gartner graphic</text>
+    </g>
+    <g transform="translate(320 70)">
+      <rect width="280" height="96" rx="12" fill="#F3F1EC"/>
+      <text x="20" y="34" font-size="26" font-weight="700" fill="#16171D">Leader</text>
+      <text x="20" y="58" font-size="13" font-weight="600" fill="#16171D">Gartner Magic Quadrant for CCaaS, 2025</text>
+      <text x="20" y="78" font-size="12" fill="#5A5D66">11th consecutive year</text>
+      <rect x="0" y="116" width="280" height="96" rx="12" fill="#22232B"/>
+      <text x="20" y="150" font-size="26" font-weight="700" fill="#F5B83D">Leader</text>
+      <text x="20" y="174" font-size="13" font-weight="600" fill="#F3F3F5">Forrester Wave: CCaaS Platforms</text>
+      <text x="20" y="194" font-size="12" fill="#A9ABB5">Q2 2025</text>
+    </g>
+  </g>
+</svg>
+</div><div class="body"><span class="res">Leader in Gartner and Forrester</span><span class="t">Supporting a Leader position in the Gartner Magic Quadrant and Forrester Wave</span><span class="go">Read case study →</span></div></a>
+      <a class="card" href="research-genesys-orchestrator.html"><div class="thumb" style="background:#EFEDE8 url(assets/img/1f8ef7799c49.jpg) center/cover no-repeat"></div><div class="body"><span class="res">Shaped agentic orchestration messaging</span><span class="t">Genesys&#x27; annual product and organization market strategy research</span><span class="go">Read case study →</span></div></a>
+      <a class="card" href="case-genesys-developer-marketing.html"><div class="thumb" style="background:#16171D"><svg width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrative sample: a developer programme running from one flagship launch to awareness and adoption, reaching 10,000+ developers">
+  <rect width="640" height="360" fill="#16171D"/>
+  <g font-family="Outfit, Arial, sans-serif">
+    <!-- Code window -->
+    <g transform="translate(36 46)">
+      <rect width="250" height="230" rx="12" fill="#1F2028"/>
+      <rect width="250" height="30" rx="12" fill="#2A2C35"/>
+      <rect y="18" width="250" height="12" fill="#2A2C35"/>
+      <circle cx="18" cy="15" r="4.5" fill="#F28C6B"/><circle cx="33" cy="15" r="4.5" fill="#F5B83D"/><circle cx="48" cy="15" r="4.5" fill="#7EE2A8"/>
+      <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="12">
+        <text x="18" y="60" fill="#9F8CF0">const</text><text x="62" y="60" fill="#F3F3F5">bot = new</text><text x="132" y="60" fill="#7EC8E3">VoiceBot</text><text x="190" y="60" fill="#F3F3F5">()</text>
+        <text x="18" y="84" fill="#F3F3F5">bot.</text><text x="48" y="84" fill="#7EC8E3">onIntent</text><text x="108" y="84" fill="#F3F3F5">(</text><text x="115" y="84" fill="#F5B83D">'order'</text><text x="168" y="84" fill="#F3F3F5">, …)</text>
+        <text x="18" y="108" fill="#F3F3F5">bot.</text><text x="48" y="108" fill="#7EC8E3">handoff</text><text x="102" y="108" fill="#F3F3F5">(</text><text x="109" y="108" fill="#F5B83D">'agent'</text><text x="162" y="108" fill="#F3F3F5">)</text>
+        <text x="18" y="132" fill="#6B6E78">// chat + voice, one platform</text>
+        <text x="18" y="156" fill="#F3F3F5">bot.</text><text x="48" y="156" fill="#7EC8E3">deploy</text><text x="96" y="156" fill="#F3F3F5">()</text>
+      </g>
+      <rect x="18" y="182" width="94" height="28" rx="6" fill="#F5B83D"/>
+      <text x="65" y="200" font-size="12" font-weight="600" fill="#16171D" text-anchor="middle">Build on it</text>
+    </g>
+    <!-- Programme funnel -->
+    <g transform="translate(318 46)">
+      <text x="0" y="12" font-size="14" font-weight="600" fill="#F3F3F5">Developer programme, Asia</text>
+      <g transform="translate(0 30)">
+        <rect width="286" height="50" rx="10" fill="#F5B83D"/>
+        <text x="16" y="22" font-size="13" font-weight="700" fill="#16171D">Launch</text>
+        <text x="16" y="39" font-size="11.5" fill="#3A2A05">Flagship launch at the annual event</text>
+      </g>
+      <g transform="translate(16 90)">
+        <rect width="254" height="50" rx="10" fill="#2A2C35"/>
+        <text x="16" y="22" font-size="13" font-weight="700" fill="#F3F3F5">Awareness</text>
+        <text x="16" y="39" font-size="11.5" fill="#A9ABB5">Webinar series and content</text>
+      </g>
+      <g transform="translate(32 150)">
+        <rect width="222" height="50" rx="10" fill="#2A2C35"/>
+        <text x="16" y="22" font-size="13" font-weight="700" fill="#F3F3F5">Adoption</text>
+        <text x="16" y="39" font-size="11.5" fill="#A9ABB5">Hackathons, community, mini-events</text>
+      </g>
+      <text x="143" y="238" font-size="22" font-weight="700" fill="#F5B83D" text-anchor="middle">10,000+ developers</text>
+    </g>
+    <text x="604" y="344" font-size="10" fill="#6B6E78" text-anchor="end">Illustrative sample</text>
+  </g>
+</svg>
+</div><div class="body"><span class="res">10,000+ developers, $1M pipeline</span><span class="t">Bringing developers to Genesys chat and voice bots in APAC<span class="badge">New</span></span><span class="go">Read case study →</span></div></a>
+    </div>
+  </section>
+
+  <section aria-labelledby="oo">
+    <h2 id="oo">Other organizations</h2>
+    <div class="orgs">
+      <a class="org" href="a-saasy-lassie.html" style="background:#F5B83D"><img class="lg-img" src="assets/img/8735636496a4.svg" alt="" aria-hidden="true"><span class="nm">A SaaSy Lassie Consulting</span></a>
+      <a class="org" href="uniphore.html" style="background:#9F8CF0"><img class="lg-img" src="assets/img/40aaaa4970f0.svg" alt="" aria-hidden="true"><span class="nm">Uniphore</span></a>
+      <a class="org" href="xoxoday.html" style="background:#F28C6B"><img class="lg-img" src="assets/img/cd436512e04e.svg" alt="" aria-hidden="true"><span class="nm">Xoxoday</span></a>
+      <a class="org" href="decipher.html" style="background:#7EE2A8"><img class="lg-img" src="assets/img/dbce261d106a.svg" alt="" aria-hidden="true"><span class="nm">Decipher Consulting</span></a>
+      <a class="org" href="smart-advisors.html" style="background:#E9A0C8"><img class="lg-img" src="assets/img/259ea29e823e.png" alt="" aria-hidden="true"><span class="nm">Smart Advisors</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Janani Rangarajan · Open to relocation</span>
+    <span class="l"><a href="mailto:jr.rajan06@gmail.com">Email</a><a href="https://www.linkedin.com/in/janani-rangarajan-98102213b" target="_blank" rel="noopener">LinkedIn</a><a href="resume.pdf">Resume</a></span>
+  </footer>
+</main>
+</body>
+</html>

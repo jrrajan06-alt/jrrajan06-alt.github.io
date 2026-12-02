@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Decipher Consulting | Janani Rangarajan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0B0C10; --panel:#15161C; --card:#1C1D24; --slot:#2A2C35; --line:#1E2028; --text:#F3F3F5; --soft:#D9DAE0; --muted:#A9ABB5; --amber:#F5B83D; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:Outfit, system-ui, sans-serif; }
+  a { color:inherit; text-decoration:none; }
+  .wrap { max-width:1240px; margin:0 auto; padding:0 32px; }
+  nav { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; min-height:68px; }
+  nav .name { font-weight:600; font-size:17px; }
+  nav .links { display:flex; gap:22px; flex-wrap:wrap; font-size:14px; color:#C5C6CE; }
+  nav .links a { display:inline-flex; align-items:center; min-height:44px; }
+  nav .links .on { color:var(--amber); }
+  .hero { position:relative; background:#121319; border-bottom:1px solid var(--line); overflow:hidden; }
+  .hero .media { position:absolute; top:0; right:0; bottom:0; width:46%; background:var(--slot); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:#9EA1AC; font-size:13px; }
+  .hero .media::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, #121319 0%, rgba(18,19,25,0.55) 18%, rgba(18,19,25,0) 45%); }
+  .hero .inner { position:relative; padding:48px 32px 44px; max-width:1240px; margin:0 auto; }
+  .hero .copy { max-width:56%; }
+  .crumb { font-size:13px; color:var(--muted); margin-bottom:18px; }
+  .hero h1 { font-size:clamp(34px, 4.6vw, 56px); font-weight:600; letter-spacing:-0.03em; line-height:1.02; margin:16px 0 12px; }
+  .meta { font-size:15px; color:#C5C6CE; margin-bottom:16px; }
+  .hero p { font-size:17px; line-height:1.6; color:var(--soft); margin:0 0 24px; }
+  .btn { display:inline-flex; align-items:center; min-height:48px; padding:0 24px; border-radius:6px; background:var(--text); color:var(--bg); font-weight:600; font-size:15px; }
+  main { padding:36px 0 64px; display:flex; flex-direction:column; gap:40px; }
+  h2 { font-size:21px; font-weight:600; margin:0 0 14px; }
+  .stats { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:12px; }
+  .stat { background:var(--card); border-radius:10px; padding:18px; }
+  .stat b { display:block; font-size:clamp(20px, 2.2vw, 28px); font-weight:600; color:var(--amber); letter-spacing:-0.01em; }
+  .stat span { display:block; font-size:14px; color:#C5C6CE; margin-top:6px; line-height:1.4; }
+  .row { display:flex; gap:14px; overflow-x:auto; padding-bottom:8px; }
+  .card { flex:0 0 280px; background:var(--card); border-radius:10px; overflow:hidden; display:flex; flex-direction:column; }
+  .card:hover { outline:2px solid var(--text); }
+  .thumb { aspect-ratio:16/9; background:var(--slot); display:flex; align-items:center; justify-content:center; font-size:12px; color:#9EA1AC; }
+  .card .body { padding:14px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .card .res { font-size:18px; font-weight:600; color:var(--amber); }
+  .card .t { font-size:15px; line-height:1.4; flex:1; }
+  .card .go { font-size:13px; color:var(--muted); }
+  .clients { display:flex; flex-wrap:wrap; gap:12px; }
+  .client { background:var(--card); border-radius:10px; padding:14px 18px; font-size:14px; color:#C5C6CE; display:flex; align-items:center; gap:10px; }
+  .client .pm { font-weight:600; font-size:17px; color:#FF5A1F; }
+  .client small { color:var(--muted); font-size:12px; }
+  .media-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; }
+  .media-grid figure { margin:0; background:var(--card); border-radius:10px; overflow:hidden; }
+  .media-grid img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top left; }
+  .media-grid figcaption { padding:12px 14px; font-size:14px; color:#C5C6CE; }
+  .orgs { display:flex; gap:12px; overflow-x:auto; padding-bottom:8px; }
+  .org { flex:0 0 190px; aspect-ratio:16/10; border-radius:10px; padding:14px; display:flex; flex-direction:column; justify-content:space-between; color:#0B0C10; }
+  .org .lg { font-size:11px; font-weight:600; opacity:.65; }
+  .org .nm { font-size:17px; font-weight:600; line-height:1.15; }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:14px; color:var(--muted); }
+  footer .l { display:flex; gap:20px; }
+  .note { position:fixed; bottom:16px; right:16px; background:#F5B83D; color:#0B0C10; font-size:12px; font-weight:600; padding:6px 12px; border-radius:999px; }
+  @media (max-width: 760px) {
+    .hero .media { position:relative; width:100%; height:200px; }
+    .hero .media::before { display:none; }
+    .hero .copy { max-width:100%; }
+    .stats { grid-template-columns:repeat(2, minmax(0,1fr)); }
+    .media-grid { grid-template-columns:1fr; }
+  }
+
+  .org .lg-img { height:26px; width:auto; max-width:75%; object-fit:contain; object-position:left; align-self:flex-start; }
+  .thumb.tt { flex-direction:column; align-items:flex-start; justify-content:flex-end; padding:14px; gap:8px; }
+  .thumb.tt svg { width:30px; height:30px; fill:none; stroke:#F3F3F5; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; opacity:.9; }
+  .thumb.tt span { font-size:12px; font-weight:600; letter-spacing:.06em; text-transform:uppercase; color:#D9DAE0; }
+  .grp { margin-bottom:26px; }
+  .grp h3 { font-size:15px; font-weight:600; color:#C5C6CE; margin:0 0 10px; }
+  .badge { display:inline-block; font-size:11px; font-weight:600; background:#F5B83D; color:#0B0C10; border-radius:999px; padding:2px 8px; margin-left:6px; vertical-align:2px; }
+
+  .stats { grid-template-columns:repeat(4, minmax(0,1fr)); }
+  @media (max-width: 760px) { .stats { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="name" href="index.html">Janani Rangarajan</a>
+    <div class="links">
+      <a href="index.html">Home</a><a class="on" href="index.html#experience">Experience</a><a href="index.html#impact">Impact</a><a href="index.html#extras">Podcasts and AI builds</a><a href="index.html#contact">Contact</a>
+    </div>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="media" aria-hidden="true" style="background:#121319 url(assets/img/ad6b8c0d8ab5.svg) center/cover no-repeat"></div>
+  <div class="inner">
+    <div class="copy">
+      <div class="crumb"><a href="index.html#experience">Experience</a> › Decipher Consulting</div>
+      <img src="assets/img/79daaf4a295e.svg" alt="Decipher Consulting logo" style="height:44px;width:auto;display:block">
+      <h1>Decipher Consulting</h1>
+      <div class="meta">Principal PMM and Co-founder · Feb 2018 – Aug 2021 · SaaS and IT services</div>
+      <p>Co-founded a PMM and GTM firm that acted as the external product marketing and GTM arm for SaaS and IT services companies. I led product launches, pricing, analyst relations and new market entry for clients including J1ffy, SG Agrotech and OptiSol Business Solutions.</p>
+      <a class="btn" href="#case-studies">View case studies</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="kr">
+    <h2 id="kr">Key results</h2>
+    <div class="stats">
+      <div class="stat"><b>0 → $1M</b><span>J1ffy ARR</span></div>
+      <div class="stat"><b>100,000</b><span>Farmers using SG Agrotech</span></div>
+      <div class="stat"><b>$100K</b><span>SG Agrotech monthly recurring revenue</span></div>
+      <div class="stat"><b>$250K</b><span>ARR for OptiSol in the US and EMEA, FY2019–21</span></div>
+    </div>
+  </section>
+
+  <section id="case-studies" aria-labelledby="cs">
+    <h2 id="cs">Case studies</h2>
+    <div class="row"><a class="card" href="launch-j1ffy.html"><div class="thumb" style="background:#16171D"><svg width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrative sample: spreadsheets replaced by a J1 visa CRM pipeline"><rect width="640" height="360" fill="#16171D"/><g font-family="Outfit, Arial, sans-serif"><text x="40" y="52" font-size="16" font-weight="600" fill="#F3F3F5" text-anchor="start">From spreadsheets to one CRM</text><text x="40" y="72" font-size="12" font-weight="400" fill="#8A8D98" text-anchor="start">J1 visa work and travel operations</text><rect x="40" y="92" width="220" height="200" rx="10" fill="#F3F1EC" /><rect x="52" y="104" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="102" y="104" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="152" y="104" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="202" y="104" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="52" y="129" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="102" y="129" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="152" y="129" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="202" y="129" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="52" y="154" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="102" y="154" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="152" y="154" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="202" y="154" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="52" y="179" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="102" y="179" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="152" y="179" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="202" y="179" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="52" y="204" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="102" y="204" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="152" y="204" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="202" y="204" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="52" y="229" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="102" y="229" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="152" y="229" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="202" y="229" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="52" y="254" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="102" y="254" width="44" height="19" rx="2" fill="#E2DED5" /><rect x="152" y="254" width="44" height="19" rx="2" fill="#D9D6CF" /><rect x="202" y="254" width="44" height="19" rx="2" fill="#E2DED5" /><path d="M276 192 H330" stroke="#F5B83D" stroke-width="3"/><path d="M322 182 L334 192 L322 202" fill="none" stroke="#F5B83D" stroke-width="3"/><rect x="350" y="92" width="250" height="200" rx="12" fill="#1F2028" /><text x="368" y="120" font-size="13" font-weight="600" fill="#F3F3F5" text-anchor="start">Applicant pipeline</text><rect x="368" y="140" width="214" height="26" rx="6" fill="#2A2C35" /><rect x="368" y="140" width="8" height="26" rx="3" fill="#3A3C46" /><text x="386" y="157" font-size="11.5" font-weight="400" fill="#C5C6CE" text-anchor="start">Applied</text><rect x="368" y="174" width="214" height="26" rx="6" fill="#2A2C35" /><rect x="368" y="174" width="8" height="26" rx="3" fill="#9F8CF0" /><text x="386" y="191" font-size="11.5" font-weight="400" fill="#C5C6CE" text-anchor="start">Documents</text><rect x="368" y="208" width="214" height="26" rx="6" fill="#2A2C35" /><rect x="368" y="208" width="8" height="26" rx="3" fill="#F28C6B" /><text x="386" y="225" font-size="11.5" font-weight="400" fill="#C5C6CE" text-anchor="start">Interview</text><rect x="368" y="242" width="214" height="26" rx="6" fill="#2A2C35" /><rect x="368" y="242" width="8" height="26" rx="3" fill="#7EE2A8" /><text x="386" y="259" font-size="11.5" font-weight="400" fill="#C5C6CE" text-anchor="start">Visa approved</text><rect x="350" y="302" width="250" height="30" rx="10" fill="#F5B83D" /><text x="475" y="322" font-size="11.5" font-weight="700" fill="#16171D" text-anchor="middle">150 free-trial sign-ups at launch</text><text x="620" y="346" font-size="10" fill="#6B6E78" text-anchor="end">Illustrative sample</text></g></svg></div><div class="body"><span class="res">150 trial sign-ups at launch</span><span class="t">Launching J1ffy in an Excel-dominated industry</span><span class="go">Read case study →</span></div></a>
+      <a class="card" href="pricing-j1ffy-wtp.html"><div class="thumb" style="background:#16171D"><svg width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrative sample: willingness-to-pay curves and pricing tiers by number of visa types"><rect width="640" height="360" fill="#16171D"/><g font-family="Outfit, Arial, sans-serif"><text x="40" y="52" font-size="16" font-weight="600" fill="#F3F3F5" text-anchor="start">Pricing on willingness to pay</text><rect x="40" y="70" width="330" height="250" rx="12" fill="#1F2028" /><line x1="70" y1="290" x2="350" y2="290" stroke="#3A3C46" stroke-width="1.5"/><line x1="70" y1="90" x2="70" y2="290" stroke="#3A3C46" stroke-width="1.5"/><path d="M80 110 C 150 130, 200 190, 340 270" fill="none" stroke="#8A8D98" stroke-width="2.5" stroke-dasharray="5 5"/><path d="M80 270 C 170 240, 240 160, 340 110" fill="none" stroke="#7EE2A8" stroke-width="2.5"/><circle cx="214" cy="186" r="8" fill="#F5B83D"/><text x="226" y="182" font-size="11.5" font-weight="600" fill="#F5B83D" text-anchor="start">Price set here</text><text x="86" y="306" font-size="10.5" font-weight="400" fill="#8A8D98" text-anchor="start">Too cheap</text><text x="290" y="306" font-size="10.5" font-weight="400" fill="#8A8D98" text-anchor="start">Too expensive</text><rect x="390" y="70" width="210" height="56" rx="10" fill="#1F2028" /><rect x="406" y="86" width="24" height="24" rx="6" fill="#3A3C46" /><text x="442" y="103" font-size="13" font-weight="600" fill="#F3F3F5" text-anchor="start">1 visa type</text><rect x="390" y="136" width="210" height="56" rx="10" fill="#1F2028" /><rect x="406" y="152" width="24" height="24" rx="6" fill="#9F8CF0" /><text x="442" y="169" font-size="13" font-weight="600" fill="#F3F3F5" text-anchor="start">2 visa types</text><rect x="390" y="202" width="210" height="56" rx="10" fill="#1F2028" /><rect x="406" y="218" width="24" height="24" rx="6" fill="#F5B83D" /><text x="442" y="235" font-size="13" font-weight="600" fill="#F3F3F5" text-anchor="start">4 visa types</text><rect x="390" y="272" width="210" height="48" rx="10" fill="#1F2028" /><text x="406" y="302" font-size="15" font-weight="700" fill="#7EE2A8" text-anchor="start">50% free-to-paid</text><text x="620" y="346" font-size="10" fill="#6B6E78" text-anchor="end">Illustrative sample</text></g></svg></div><div class="body"><span class="res">0 → $1M ARR</span><span class="t">Willingness-to-pay pricing for a PLG product</span><span class="go">Read case study →</span></div></a>
+      <a class="card" href="launch-sg-agrotech.html"><div class="thumb" style="background:#16171D"><svg width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Illustrative sample: farm receipts captured on a phone and turned into a credit record for lenders"><rect width="640" height="360" fill="#16171D"/><g font-family="Outfit, Arial, sans-serif"><text x="40" y="52" font-size="16" font-weight="600" fill="#F3F3F5" text-anchor="start">Farm cashflow, digitised</text><text x="40" y="72" font-size="12" font-weight="400" fill="#8A8D98" text-anchor="start">Receipts in, a loan-ready record out</text><rect x="60" y="90" width="150" height="240" rx="22" fill="#0F1014" /><rect x="68" y="104" width="134" height="212" rx="14" fill="#F3F1EC" /><text x="80" y="128" font-size="12" font-weight="700" fill="#16171D" text-anchor="start">Receipts</text><rect x="80" y="140" width="110" height="24" rx="6" fill="#E7E3DA" /><rect x="86" y="146" width="12" height="12" rx="3" fill="#7EE2A8" /><rect x="104" y="149" width="70" height="6" rx="3.0" fill="#CFCBC2" /><rect x="80" y="172" width="110" height="24" rx="6" fill="#E7E3DA" /><rect x="86" y="178" width="12" height="12" rx="3" fill="#F5B83D" /><rect x="104" y="181" width="70" height="6" rx="3.0" fill="#CFCBC2" /><rect x="80" y="204" width="110" height="24" rx="6" fill="#E7E3DA" /><rect x="86" y="210" width="12" height="12" rx="3" fill="#7EE2A8" /><rect x="104" y="213" width="70" height="6" rx="3.0" fill="#CFCBC2" /><rect x="80" y="236" width="110" height="24" rx="6" fill="#E7E3DA" /><rect x="86" y="242" width="12" height="12" rx="3" fill="#F28C6B" /><rect x="104" y="245" width="70" height="6" rx="3.0" fill="#CFCBC2" /><rect x="80" y="268" width="110" height="24" rx="6" fill="#E7E3DA" /><rect x="86" y="274" width="12" height="12" rx="3" fill="#7EE2A8" /><rect x="104" y="277" width="70" height="6" rx="3.0" fill="#CFCBC2" /><path d="M228 210 H290" stroke="#F5B83D" stroke-width="3"/><path d="M282 200 L294 210 L282 220" fill="none" stroke="#F5B83D" stroke-width="3"/><rect x="310" y="120" width="150" height="180" rx="12" fill="#1F2028" /><text x="326" y="148" font-size="13" font-weight="600" fill="#F3F3F5" text-anchor="start">Credit record</text><rect x="330" y="235.0" width="16" height="45.0" rx="4" fill="#7EE2A8" /><rect x="354" y="221.5" width="16" height="58.5" rx="4" fill="#7EE2A8" /><rect x="378" y="226.0" width="16" height="54.0" rx="4" fill="#7EE2A8" /><rect x="402" y="208.0" width="16" height="72.0" rx="4" fill="#7EE2A8" /><rect x="426" y="199.0" width="16" height="81.0" rx="4" fill="#7EE2A8" /><rect x="480" y="120" width="120" height="84" rx="12" fill="#1F2028" /><text x="540" y="160" font-size="18" font-weight="700" fill="#F5B83D" text-anchor="middle">100,000</text><text x="540" y="182" font-size="11" font-weight="400" fill="#C5C6CE" text-anchor="middle">farmers</text><rect x="480" y="216" width="120" height="84" rx="12" fill="#1F2028" /><text x="540" y="256" font-size="18" font-weight="700" fill="#F5B83D" text-anchor="middle">$100K</text><text x="540" y="278" font-size="11" font-weight="400" fill="#C5C6CE" text-anchor="middle">MRR</text><text x="620" y="346" font-size="10" fill="#6B6E78" text-anchor="end">Illustrative sample</text></g></svg></div><div class="body"><span class="res">100,000 farmers</span><span class="t">Launching a subscription agri-tech product</span><span class="go">Read case study →</span></div></a></div>
+  </section>
+
+  <section aria-labelledby="oo">
+    <h2 id="oo">Other organizations</h2>
+    <div class="orgs">
+      <a class="org" href="a-saasy-lassie.html" style="background:#F5B83D"><img class="lg-img" src="assets/img/8735636496a4.svg" alt="" aria-hidden="true"><span class="nm">A SaaSy Lassie Consulting</span></a>
+      <a class="org" href="genesys.html" style="background:#7EC8E3"><img class="lg-img" src="assets/img/6a41a069210d.svg" alt="" aria-hidden="true"><span class="nm">Genesys</span></a>
+      <a class="org" href="uniphore.html" style="background:#9F8CF0"><img class="lg-img" src="assets/img/40aaaa4970f0.svg" alt="" aria-hidden="true"><span class="nm">Uniphore</span></a>
+      <a class="org" href="xoxoday.html" style="background:#F28C6B"><img class="lg-img" src="assets/img/cd436512e04e.svg" alt="" aria-hidden="true"><span class="nm">Xoxoday</span></a>
+      <a class="org" href="smart-advisors.html" style="background:#E9A0C8"><img class="lg-img" src="assets/img/259ea29e823e.png" alt="" aria-hidden="true"><span class="nm">Smart Advisors</span></a>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Janani Rangarajan · Open to relocation</span>
+    <span class="l"><a href="mailto:jr.rajan06@gmail.com">Email</a><a href="https://www.linkedin.com/in/janani-rangarajan-98102213b" target="_blank" rel="noopener">LinkedIn</a><a href="resume.pdf">Resume</a></span>
+  </footer>
+</main>
+</body>
+</html>
