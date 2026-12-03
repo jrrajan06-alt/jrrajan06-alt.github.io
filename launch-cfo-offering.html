@@ -1,12 +1,13 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="noindex, nofollow" name="robots"/>
 <title>Productizing a CFO offering | Janani Rangarajan</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
   :root { --bg:#0B0C10; --panel:#15161C; --card:#1C1D24; --slot:#2A2C35; --line:#1E2028; --text:#F3F3F5; --soft:#D9DAE0; --muted:#A9ABB5; --amber:#F5B83D; }
   * { box-sizing: border-box; }
@@ -265,84 +266,91 @@
   .cs-hero svg { position:absolute; inset:0; }
   .built { grid-template-columns:minmax(0,1fr); }
 </style>
-</head>
+<style id="declutter-css">
+/* ---- Declutter pass ---- */
+body .cs-hero { height:200px !important; min-height:0 !important; }
+body .cs-head { margin-top:-16px; }
+body .cs-head .tags { display:none; }
+body .cs-head h1 { max-width:820px; }
+body .cs-head .lede { max-width:720px; }
+body .facts.line { display:flex !important; flex-wrap:wrap; gap:6px 0; background:none !important; border:0 !important;
+  border-radius:0; overflow:visible; margin-top:14px; font-size:14px; color:var(--muted); }
+body .facts.line span + span::before { content:"·"; margin:0 10px; color:#55576A; }
+body .facts.line b { color:#D9DAE0; font-weight:500; }
+body .stats3 { gap:0 !important; border-top:1px solid var(--line); border-bottom:1px solid var(--line); margin:34px 0 10px; }
+body .stats3 .stat { background:none !important; border-radius:0; padding:22px 24px 22px 0; }
+body .stats3 .stat + .stat { border-left:1px solid var(--line); padding-left:24px; }
+body .stats3 .stat:first-child b { color:var(--amber) !important; }
+body .stats3 .stat:first-child span { color:#C5C6CE !important; }
+body .stats3 .stat b { font-size:34px; }
+body .read { max-width:740px; }
+body .read h2 { margin-bottom:12px; }
+body .read p { font-size:17px; line-height:1.65; color:#D9DAE0; margin:0 0 12px; }
+body .read .with { font-size:15px; color:var(--muted); }
+body .read .with b { color:#C5C6CE; font-weight:500; }
+body #approach.band { background:none !important; padding:0 !important; border:0 !important; }
+body ol.dsteps { list-style:none; margin:0; padding:0; max-width:740px; counter-reset:s; }
+body ol.dsteps > li { display:block; border:0; position:relative; padding:0 0 26px 52px; counter-increment:s; }
+body ol.dsteps > li::before { content:counter(s); position:absolute; left:0; top:0; width:32px; height:32px; border-radius:50%;
+  border:1.5px solid var(--amber); color:var(--amber); font-weight:600; font-size:15px; display:flex; align-items:center; justify-content:center; }
+body ol.dsteps > li:not(:last-child)::after { content:""; position:absolute; left:16px; top:38px; bottom:6px; width:1px; background:var(--line); }
+body ol.dsteps h3 { font-size:19px; margin:4px 0 6px; }
+body ol.dsteps p { font-size:16px; line-height:1.6; color:#C5C6CE; margin:0 0 6px; }
+body ol.dsteps p.why { font-size:15px; color:var(--muted); }
+body ol.dsteps p.why b { color:var(--amber); font-weight:600; }
+body #results.win { display:block !important; background:none !important; border:0 !important; padding:0 !important; max-width:740px; }
+body #results .results li { font-size:16px; }
+body .row.three { overflow:visible; }
+body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
+@media (max-width: 760px) {
+  body .stats3 { grid-template-columns:minmax(0,1fr) !important; }
+  body .stats3 .stat + .stat { border-left:0; border-top:1px solid var(--line); padding-left:0; }
+  body .row.three { flex-direction:column; }
+}
+</style></head>
 <body>
 <div class="wrap">
-  <nav aria-label="Main">
-    <a class="name" href="index.html">Janani Rangarajan</a>
-    <div class="links"><a href="index.html">Home</a><a class="on" href="index.html#experience">Experience</a><a href="index.html#impact">Impact</a><a href="index.html#extras">Podcasts and AI builds</a><a href="index.html#contact">Contact</a></div>
-  </nav>
+<nav aria-label="Main">
+<a class="name" href="index.html">Janani Rangarajan</a>
+<div class="links"><a href="index.html">Home</a><a class="on" href="index.html#experience">Experience</a><a href="index.html#impact">Impact</a><a href="index.html#extras">Podcasts and AI builds</a><a href="index.html#contact">Contact</a></div>
+</nav>
+</div>
+<div aria-label="Abstract growth chart" class="cs-hero" role="img"></div>
+<main class="wrap">
+<header class="cs-head">
+<div class="crumb"><a href="index.html#experience">Experience</a> › <a href="smart-advisors.html">Smart Advisors</a> › Case study</div>
+<div class="tags"><span class="tag">Product launch</span><span class="tag">Founding PMM</span></div>
+<h1>Productizing a CFO offering</h1>
+<p class="lede">As the first product marketing and marketing hire at a boutique investment bank, I turned its CFO services into a product and launched it.</p>
+<div class="facts line"><span>Company: <b>Smart Advisors LLP</b></span><span>My role: <b>Founding PMM and Marketer</b></span><span>Timeline: <b>Jun 2015 – Jan 2018</b></span><span>Audience: <b>Solo founders and startup founders</b></span></div>
+</header>
+<section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>$100K</b><span>Monthly recurring revenue</span></div><div class="stat"><b>60%</b><span>Lower price than the virtual CFO service</span></div><div class="stat"><b>0 to 1</b><span>Service turned into a product</span></div></div></section>
+
+
+<section class="read" id="context"><h2>The challenge</h2><p>Smart Advisors is a boutique investment bank. I joined as its first product marketing and marketing hire.</p><p>Virtual CFO services were sold as costly, bespoke engagements, with too many friction points in sales and delays in deal closures.</p></section>
+<section class="read" id="role"><h2>My role</h2><p>Mapping the product workflow, working with an external tech agency to build the product, and launching it</p><p class="with"><b>Worked with:</b> Leadership, engineers, and end customers</p></section>
+<section class="band" id="approach">
+<h2>Approach: key decisions</h2>
+
+<ol class="dsteps"><li><h3>Productize the offering</h3><p>I turned the virtual CFO service into a product, mapping its workflow so it could be delivered the same way for every customer.</p><p class="why"><b>Why:</b> Bespoke engagements were costly and slow to sell. A defined product cut costs and removed friction in the sales process.</p></li><li><h3>Make it a SaaS subscription</h3><p>We offered the product as a monthly SaaS subscription, priced 60% lower than the virtual CFO offering.</p><p class="why"><b>Why:</b> A lower monthly price suited solo and startup founders, and it gave the business recurring revenue.</p></li></ol>
+</section>
+<section id="built">
+<h2>What I built</h2>
+<div class="legacy"><figure class="sample"><div class="doc"><div class="bar"><span>Productized offer: structure</span><b>Illustrative sample</b></div><div class="inner"><div aria-label="Productized offer built from scope, packages, pricing, and proof" class="offer" role="img"><div class="orow"><div class="ob"><span class="on">01</span><h4>Scope</h4><p>What exactly is included?</p></div><div class="ob"><span class="on">02</span><h4>Packages</h4><p>Which tier fits which company?</p></div><div class="ob"><span class="on">03</span><h4>Pricing</h4><p>A monthly fee instead of one-off projects</p></div><div class="ob"><span class="on">04</span><h4>Proof</h4><p>Results for similar clients</p></div></div><div class="oarrow"><span></span></div><div class="oout">One productized CFO offering</div></div></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure></div>
+</section>
+<section class="win" id="results">
+
+<div><h2>Results</h2><ul class="results"><li><span>Generated $100K in monthly recurring revenue</span></li></ul></div>
+</section>
+<div class="pn">
+<a href="smart-advisors.html"><small>← Back to</small><span>Smart Advisors</span></a>
+<a class="nx" href="launch-cfo-offering.html"><small>Next case study →</small><span>Productizing a CFO offering</span></a>
 </div>
 
-<div class="cs-hero" role="img" aria-label="Abstract growth chart"></div>
-
-<main class="wrap">
-  <header class="cs-head">
-    <div class="crumb"><a href="index.html#experience">Experience</a> › <a href="smart-advisors.html">Smart Advisors</a> › Case study</div>
-    <div class="tags"><span class="tag">Product launch</span><span class="tag">Founding PMM</span></div>
-    <h1>Productizing a CFO offering</h1>
-    <p class="lede">As the first product marketing and marketing hire at a boutique investment bank, I turned its CFO services into a product and launched it.</p>
-    <dl class="facts"><div><dt>Company</dt><dd>Smart Advisors LLP</dd></div><div><dt>My role</dt><dd>Founding PMM and Marketer</dd></div><div><dt>Timeline</dt><dd>Jun 2015 – Jan 2018</dd></div><div><dt>Audience</dt><dd>Solo founders and startup founders</dd></div></dl>
-  </header>
-
-  <section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>$100K</b><span>Monthly recurring revenue</span></div><div class="stat"><b>60%</b><span>Lower price than the virtual CFO service</span></div><div class="stat"><b>0 to 1</b><span>Service turned into a product</span></div></div></section>
-
-  <nav class="toc" aria-label="On this page">
-    <a href="#glance">At a glance</a><a href="#context">Context</a><a href="#role">My role</a><a href="#approach">Approach</a><a href="#built">What I built</a><a href="#results">Results</a>
-  </nav>
-
-  <section id="glance" aria-label="At a glance">
-    <div class="glance">
-      <div><h3>Situation</h3><p>Virtual CFO services were costly, so customers were hard to find. Productizing the offering brought the cost down.</p></div>
-      <div><h3>My role</h3><p>Productized and launched a CFO offering as the first PMM and marketing hire.</p></div>
-      <div><h3>Result</h3><ul class="gl"><li>Generated $100K in monthly recurring revenue</li></ul></div>
-    </div>
-  </section>
-
-  <section id="context" class="two">
-    <div class="prose ctx"><h2>Context</h2><p>Smart Advisors is a boutique investment bank. I joined as its first product marketing and marketing hire.</p></div>
-    <div class="prose ctx problem"><h2>The problem</h2><p>Virtual CFO services were sold as costly, bespoke engagements, with too many friction points in sales and delays in deal closures.</p></div>
-  </section>
-
-  <section id="role">
-    <h2>My role</h2>
-    <div class="role">
-      <div><p class="lbl">I owned</p><p>Mapping the product workflow, working with an external tech agency to build the product, and launching it</p></div>
-      <div><p class="lbl">I worked with</p><p>Leadership, engineers, and end customers</p></div>
-    </div>
-  </section>
-
-  <section id="approach" class="band">
-    <h2>Approach: key decisions</h2>
-    <p style="margin:-6px 0 18px;font-size:14px;color:var(--muted)">Select <span style="display:inline-flex;width:20px;height:20px;border-radius:50%;border:1.5px solid #F5B83D;color:#F5B83D;font-weight:700;font-size:12px;align-items:center;justify-content:center">?</span> to see why.</p>
-    <ol class="flow"><li class="flow-step"><div class="fs-top"><span class="fs-n">1</span><svg class="fs-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 17l8 4 8-4M4 12l8 4 8-4M12 3l8 4-8 4-8-4z"/></svg><details class="why"><summary aria-label="Why this decision">?</summary><p>Bespoke engagements were costly and slow to sell. A defined product cut costs and removed friction in the sales process.</p></details></div><h3>Productize the offering</h3><p>I turned the virtual CFO service into a product, mapping its workflow so it could be delivered the same way for every customer.</p></li><li class="flow-step"><div class="fs-top"><span class="fs-n">2</span><svg class="fs-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="M7 6h10M6 8l5 8M18 8l-5 8"/></svg><details class="why"><summary aria-label="Why this decision">?</summary><p>A lower monthly price suited solo and startup founders, and it gave the business recurring revenue.</p></details></div><h3>Make it a SaaS subscription</h3><p>We offered the product as a monthly SaaS subscription, priced 60% lower than the virtual CFO offering.</p></li></ol>
-  </section>
-
-  <section id="built">
-    <h2>What I built</h2>
-    <div class="legacy"><figure class="sample"><div class="doc"><div class="bar"><span>Productized offer: structure</span><b>Illustrative sample</b></div><div class="inner"><div aria-label="Productized offer built from scope, packages, pricing, and proof" class="offer" role="img"><div class="orow"><div class="ob"><span class="on">01</span><h4>Scope</h4><p>What exactly is included?</p></div><div class="ob"><span class="on">02</span><h4>Packages</h4><p>Which tier fits which company?</p></div><div class="ob"><span class="on">03</span><h4>Pricing</h4><p>A monthly fee instead of one-off projects</p></div><div class="ob"><span class="on">04</span><h4>Proof</h4><p>Results for similar clients</p></div></div><div class="oarrow"><span></span></div><div class="oout">One productized CFO offering</div></div></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure></div>
-    
-  </section>
-
-  <section id="results" class="win">
-    <div class="big"><b>$100K</b><span>Monthly recurring revenue</span></div>
-    <div><h2>Results</h2><ul class="results"><li><span>Generated $100K in monthly recurring revenue</span></li></ul></div>
-  </section>
-
-  <div class="pn">
-    <a href="smart-advisors.html"><small>← Back to</small><span>Smart Advisors</span></a>
-    <a class="nx" href="launch-cfo-offering.html"><small>Next case study →</small><span>Productizing a CFO offering</span></a>
-  </div>
-
-  <section aria-labelledby="more">
-    <h2 id="more">More from Smart Advisors</h2>
-    <div class="row"></div>
-  </section>
-
-  <footer>
-    <span>© 2026 Janani Rangarajan · Open to relocation</span>
-    <span class="l"><a href="mailto:jr.rajan06@gmail.com">Email</a><a href="https://www.linkedin.com/in/janani-rangarajan-98102213b" target="_blank" rel="noopener">LinkedIn</a><a href="resume.pdf">Resume</a></span>
-  </footer>
+<footer>
+<span>© 2026 Janani Rangarajan · Open to relocation</span>
+<span class="l"><a href="mailto:jr.rajan06@gmail.com">Email</a><a href="https://www.linkedin.com/in/janani-rangarajan-98102213b" rel="noopener" target="_blank">LinkedIn</a><a href="resume.pdf">Resume</a></span>
+</footer>
 </main>
 </body>
 </html>
