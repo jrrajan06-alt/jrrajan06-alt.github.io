@@ -307,6 +307,22 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
   body .stats3 .stat + .stat { border-left:0; border-top:1px solid var(--line); padding-left:0; }
   body .row.three { flex-direction:column; }
 }
+</style><style id="hover-css">
+.card { position:relative; transition:transform .22s ease, box-shadow .22s ease; will-change:transform; }
+.card .thumb { position:relative; overflow:hidden; }
+.card .peek { position:absolute; inset:auto 0 0 0; padding:14px 16px 12px; background:rgba(11,12,16,.88);
+  border-top:2px solid var(--amber); transform:translateY(101%); transition:transform .22s ease; pointer-events:none; }
+.card .peek b { display:block; font-size:22px; font-weight:700; color:var(--amber); line-height:1.1; }
+.card .peek span { font-size:13px; color:#E6E7EB; }
+@media (hover:hover) {
+  .card:hover, .card:focus-visible { transform:translateY(-6px) scale(1.03); box-shadow:0 14px 30px rgba(0,0,0,.55); z-index:2; outline:none; }
+  .card:hover .peek, .card:focus-visible .peek { transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card .peek { transition:none; }
+  .card:hover, .card:focus-visible { transform:none; }
+}
+.row { overflow-y:visible; padding-top:8px; padding-bottom:12px; }
 </style></head>
 <body>
 <div class="wrap">
@@ -325,13 +341,10 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="facts line"><span>Company: <b>Genesys</b></span><span>My role: <b>Senior Marketing Manager</b></span><span>Timeline: <b>Aug 2024 – May 2025</b></span><span>Audience: <b>Gartner and Forrester analysts</b></span></div>
 </header>
 <section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>Leader</b><span>Gartner Magic Quadrant for CCaaS, 2025</span></div><div class="stat"><b>Leader</b><span>Forrester Wave: CCaaS Platforms, Q2 2025</span></div><div class="stat"><b>Asia</b><span>Including India: briefings, submission content, use cases, and references I contributed</span></div></div></section>
-
-
 <section class="read" id="context"><h2>The challenge</h2><p>Genesys sells contact centre and customer experience software to enterprises worldwide. I led PMM and marketing for Asia, including India, and supported global analyst conversations as part of the global PMM team.</p><p>In the contact centre market, the Gartner Magic Quadrant and the Forrester Wave strongly shape enterprise shortlists. Genesys had been a Leader in the Magic Quadrant for many years, so the goal was to keep that position while the market shifted towards AI.</p><p>Holding a Leader position is its own challenge. Analysts expect a leader to show where it is heading next, with evidence from customers in every major region, not just North America and Europe.</p><p>Genesys also had to explain how it approached AI at a time when competitors were racing to release AI features quickly.</p></section>
 <section class="read" id="role"><h2>My role</h2><p>Part of the team providing the input from Asia, including India, for analyst evaluations: briefing preparation, submission content, new use cases from the region, and customer references</p><p class="with"><b>Worked with:</b> Internally: customer success, the product team, and the Customer Advisory Board Externally: customers, the analyst relations team, and the analysts themselves</p></section>
 <section class="band" id="approach">
 <h2>Approach: key decisions</h2>
-
 <ol class="dsteps"><li><h3>Position Genesys as an agentic experience orchestrator</h3><p>Genesys positioned itself as orchestrating the whole customer experience, covering every touchpoint rather than just the contact centre. I contributed learnings from Asia and the results of positioning beta tests run in the region, which also fed into Genesys's <a href="research-genesys-orchestrator.html">annual market strategy research</a>.</p><p class="why"><b>Why:</b> Analysts evaluate vision as well as features. A clear, tested position on where customer experience is heading gives them a reason to rate a vendor as a leader, and regional test results showed the positioning worked with real buyers.</p></li><li><h3>Make ethical AI and safety a strength</h3><p>We highlighted Genesys's approach to ethical and responsible AI: new AI capabilities can reach the market a little later than some competitors', because they are tested to be the safest.</p><p class="why"><b>Why:</b> Without context, a slower release pace can look like falling behind. Articulating the reasons for the slowness, i.e. safety and testing, showed analysts it was a deliberate choice that protects enterprise customers.</p></li><li><h3>Bring evidence from Asia into global submissions</h3><p>For both the Gartner and Forrester evaluations, I prepared briefing material, submission content, new use cases, and customer references from Asia, including India.</p><p class="why"><b>Why:</b> Analysts want proof of success across regions. Evidence from Asia showed Genesys delivering for customers well beyond its core markets.</p></li></ol>
 </section>
 <section id="built">
@@ -339,7 +352,6 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="legacy"><figure class="sample"><div class="doc"><div class="bar"><span>Asia input pack for analyst evaluations</span><b>Recreated sample</b></div><div class="inner"><div aria-label="Asia input pack: briefing prep, submission content, new use cases, and customer references, feeding the Gartner Magic Quadrant and Forrester Wave evaluations" class="pack" role="img"><div class="kin"><div class="kcards"><div class="kc"><h4>Briefing prep</h4><p>Market context for Asia and India, momentum, and talking points for spokespeople</p></div><div class="kc"><h4>Submission content</h4><p>Regional evidence for capability and strategy questions</p></div><div class="kc"><h4>New use cases</h4><p>Use cases from customers in Asia, for example:</p><q>Customer A, a regional bank, unified voice and digital channels</q></div><div class="kc"><h4>Customer references</h4><p>Customers in Asia ready to speak with analysts</p></div></div><div class="karr"></div><div class="kend"><small>Fed into</small><b>Gartner Magic Quadrant</b><b>Forrester Wave</b></div></div></div></div></div><figcaption>Recreated sample; originals confidential.</figcaption></figure><figure class="sample"><div class="doc"><div class="bar"><span>Positioning beta test: summary</span><b>Illustrative sample</b></div><div class="inner"><table><thead><tr><th>Positioning tested</th><th>Audience</th><th>What we learned</th></tr></thead><tbody><tr><td>Agentic experience orchestration across every touchpoint</td><td>CX and contact centre leaders</td><td>Resonated because it described outcomes, not just features</td></tr><tr><td>AI-powered contact centre</td><td>IT and operations buyers</td><td>Clear, but sounded similar to competitors</td></tr><tr><td>Responsible AI, built in</td><td>Regulated industries</td><td>Built trust, especially in banking and government</td></tr></tbody></table></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure><figure class="sample"><div class="doc"><div class="bar"><span>Responsible AI proof points for analysts</span><b>Illustrative sample</b></div><div class="inner"><table><thead><tr><th>What we claim</th><th>Evidence we show</th></tr></thead><tbody><tr><td>AI is tested before release</td><td>How new capabilities move from beta to general availability</td></tr><tr><td>Safety is built in</td><td>Guardrails, human oversight, and data protection controls</td></tr><tr><td>Customers stay in control</td><td>Configuration options customers use to govern AI</td></tr></tbody></table></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure></div>
 </section>
 <section class="win" id="results">
-
 <div><h2>Results</h2><ul class="results"><li><span>Genesys named a Leader in the <a href="https://www.genesys.com/resources/gartner-magic-quadrant-for-contact-center-as-a-service" rel="noopener" target="_blank">2025 Gartner Magic Quadrant for Contact Center as a Service</a>, its 11th consecutive year as a Leader</span></li><li><span>Genesys named a Leader in <a href="https://www.genesys.com/resources/the-forrester-wave-contact-center-as-a-service" rel="noopener" target="_blank">The Forrester Wave: Contact Center as a Service Platforms, Q2 2025</a></span></li><li><span>Use cases and customer references from Asia included in the evidence Genesys gave analysts</span></li></ul></div>
 </section>
 <div class="pn">
@@ -348,7 +360,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </div>
 <section aria-labelledby="more">
 <h2 id="more">More from Genesys</h2>
-<div class="row three"><a class="card" href="positioning-genesys-bpo.html"><div class="thumb" style="background:#EFE9E1 url(bcbe357011a2.jpg) center/cover no-repeat"></div><div class="body"><span class="res">$7M BPO pipeline in 3 months</span><span class="t">Localized positioning for BPOs in Asia</span><span class="go">Read case study →</span></div></a><a class="card" href="research-genesys-orchestrator.html"><div class="thumb" style="background:#EFEDE8 url(1f8ef7799c49.jpg) center/cover no-repeat"></div><div class="body"><span class="res">Shaped agentic orchestration messaging</span><span class="t">Genesys' annual product and organization market strategy research</span><span class="go">Read case study →</span></div></a><a class="card" href="case-genesys-developer-marketing.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: a developer programme running from one flagship launch to awareness and adoption, reaching 10,000+ developers" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div class="row three"><a class="card" href="positioning-genesys-bpo.html"><div class="thumb" style="background:#EFE9E1 url(bcbe357011a2.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>$7M BPO pipeline in 3 months</b><span>Read case study →</span></div></div><div class="body"><span class="res">$7M BPO pipeline in 3 months</span><span class="t">Localized positioning for BPOs in Asia</span><span class="go">Read case study →</span></div></a><a class="card" href="research-genesys-orchestrator.html"><div class="thumb" style="background:#EFEDE8 url(1f8ef7799c49.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>Shaped agentic orchestration messaging</b><span>Read case study →</span></div></div><div class="body"><span class="res">Shaped agentic orchestration messaging</span><span class="t">Genesys' annual product and organization market strategy research</span><span class="go">Read case study →</span></div></a><a class="card" href="case-genesys-developer-marketing.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: a developer programme running from one flagship launch to awareness and adoption, reaching 10,000+ developers" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <g transform="translate(36 46)">
@@ -388,7 +400,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="604" y="344">Illustrative sample</text>
 </g>
 </svg>
-</div><div class="body"><span class="res">10,000+ developers, $1M pipeline</span><span class="t">Bringing developers to Genesys chat and voice bots in APAC</span><span class="go">Read case study →</span></div></a></div>
+<div aria-hidden="true" class="peek"><b>10,000+ developers, $1M pipeline</b><span>Read case study →</span></div></div><div class="body"><span class="res">10,000+ developers, $1M pipeline</span><span class="t">Bringing developers to Genesys chat and voice bots in APAC</span><span class="go">Read case study →</span></div></a></div>
 </section>
 <footer>
 <span>© 2026 Janani Rangarajan · Open to relocation</span>

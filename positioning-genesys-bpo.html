@@ -295,6 +295,22 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
   body .stats3 .stat + .stat { border-left:0; border-top:1px solid var(--line); padding-left:0; }
   body .row.three { flex-direction:column; }
 }
+</style><style id="hover-css">
+.card { position:relative; transition:transform .22s ease, box-shadow .22s ease; will-change:transform; }
+.card .thumb { position:relative; overflow:hidden; }
+.card .peek { position:absolute; inset:auto 0 0 0; padding:14px 16px 12px; background:rgba(11,12,16,.88);
+  border-top:2px solid var(--amber); transform:translateY(101%); transition:transform .22s ease; pointer-events:none; }
+.card .peek b { display:block; font-size:22px; font-weight:700; color:var(--amber); line-height:1.1; }
+.card .peek span { font-size:13px; color:#E6E7EB; }
+@media (hover:hover) {
+  .card:hover, .card:focus-visible { transform:translateY(-6px) scale(1.03); box-shadow:0 14px 30px rgba(0,0,0,.55); z-index:2; outline:none; }
+  .card:hover .peek, .card:focus-visible .peek { transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card .peek { transition:none; }
+  .card:hover, .card:focus-visible { transform:none; }
+}
+.row { overflow-y:visible; padding-top:8px; padding-bottom:12px; }
 </style></head>
 <body>
 <div class="wrap">
@@ -313,13 +329,10 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="facts line"><span>Company: <b>Genesys</b></span><span>My role: <b>Senior Marketing Manager</b></span><span>Timeline: <b>Aug 2024 – May 2025</b></span><span>Audience: <b>BPO leaders in Asia, including India</b></span></div>
 </header>
 <section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>$7M</b><span>Fresh BPO pipeline in 3 months</span></div><div class="stat"><b>$2.5M</b><span>Closed in 6 months</span></div><div class="stat"><b>Top 25+</b><span>Reaching BPOs beyond the largest 25 in Asia</span></div></div></section>
-
-
 <section class="read" id="context"><h2>The challenge</h2><p>Genesys wanted localized positioning, messaging, and marketing to attract new BPO customers in Asia, including India, beyond the top 25 BPOs it already worked with.</p><p>BPOs were hesitant. Genesys had led with AI messaging without addressing the revenue impact AI could have on a BPO's business.</p></section>
 <section class="read" id="role"><h2>My role</h2><p>Revamping the positioning, messaging, ROI story, and assets for BPOs, and the research and events that followed</p><p class="with"><b>Worked with:</b> Sales, marketing, and CSMs, to localize the positioning, test it, and launch it The AI BPO of the Future whitepaper was created with the analyst firm Twimbit</p></section>
 <section class="band" id="approach">
 <h2>Approach: key decisions</h2>
-
 <ol class="dsteps"><li><h3>Address the revenue concern head on</h3><p>The new positioning and ROI focused on the benefits Genesys's AI-powered customer orchestration brings to a BPO's own clients.</p><p class="why"><b>Why:</b> BPOs sell to clients. Showing how AI helps them win and serve clients turned a threat into an advantage.</p></li><li><h3>Use independent research</h3><p>I collaborated with the analyst firm Twimbit on the whitepaper <a href="https://www.genesys.com/en-sg/resources/ai-bpo-of-the-future" rel="noopener" target="_blank"><em>AI BPO of the Future: Transforming BPOs in an AI world</em></a>. It mixed qualitative interviews with CX and BPO leaders across APAC with quantitative industry trends, focused on an AI transformation roadmap for BPOs.</p><p class="why"><b>Why:</b> BPO leaders trust independent evidence more than vendor claims.</p></li><li><h3>Discuss the findings in person</h3><p>I organized webinars, curated roundtables, and bespoke events for BPO leaders to discuss the report.</p><p class="why"><b>Why:</b> Smaller, peer-led conversations built trust and opened sales conversations.</p></li></ol>
 </section>
 <section id="built">
@@ -328,7 +341,6 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="built-extra"><figure class="shot"><img alt="From the AI BPO of the Future report: AI-assisted, AI-augmented and AI-transformed services" src="e7e8b99c9511.jpg" style="background:#FFFFFF"/><figcaption>From the AI BPO of the Future report: AI-assisted, AI-augmented and AI-transformed services</figcaption></figure><figure class="shot"><img alt="From the AI BPO of the Future report: how CX leaders are using AI" src="d3f6a8b508a0.jpg" style="background:#FFFFFF"/><figcaption>From the AI BPO of the Future report: how CX leaders are using AI</figcaption></figure></div>
 </section>
 <section class="win" id="results">
-
 <div><h2>Results</h2><ul class="results"><li><span>$7M in fresh BPO pipeline in 3 months</span></li><li><span>$2.5M closed in 6 months</span></li><li><span>Part of a $50M pipeline in 3 quarters from localized positioning, messaging, and partner marketing across India and Asia</span></li><li><span><a href="https://www.genesys.com/en-sg/resources/ai-bpo-of-the-future" rel="noopener" target="_blank"><em>AI BPO of the Future: Transforming BPOs in an AI world</em></a>, a whitepaper for BPOs in APAC, created with Twimbit</span></li></ul></div>
 </section>
 <div class="pn">
@@ -365,7 +377,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </g>
 </g>
 </svg>
-</div><div class="body"><span class="res">Leader in Gartner and Forrester</span><span class="t">Supporting a Leader position in the Gartner Magic Quadrant and Forrester Wave</span><span class="go">Read case study →</span></div></a><a class="card" href="research-genesys-orchestrator.html"><div class="thumb" style="background:#EFEDE8 url(1f8ef7799c49.jpg) center/cover no-repeat"></div><div class="body"><span class="res">Shaped agentic orchestration messaging</span><span class="t">Genesys' annual product and organization market strategy research</span><span class="go">Read case study →</span></div></a><a class="card" href="case-genesys-developer-marketing.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: a developer programme running from one flagship launch to awareness and adoption, reaching 10,000+ developers" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div aria-hidden="true" class="peek"><b>Leader in Gartner and Forrester</b><span>Read case study →</span></div></div><div class="body"><span class="res">Leader in Gartner and Forrester</span><span class="t">Supporting a Leader position in the Gartner Magic Quadrant and Forrester Wave</span><span class="go">Read case study →</span></div></a><a class="card" href="research-genesys-orchestrator.html"><div class="thumb" style="background:#EFEDE8 url(1f8ef7799c49.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>Shaped agentic orchestration messaging</b><span>Read case study →</span></div></div><div class="body"><span class="res">Shaped agentic orchestration messaging</span><span class="t">Genesys' annual product and organization market strategy research</span><span class="go">Read case study →</span></div></a><a class="card" href="case-genesys-developer-marketing.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: a developer programme running from one flagship launch to awareness and adoption, reaching 10,000+ developers" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <g transform="translate(36 46)">
@@ -405,7 +417,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="604" y="344">Illustrative sample</text>
 </g>
 </svg>
-</div><div class="body"><span class="res">10,000+ developers, $1M pipeline</span><span class="t">Bringing developers to Genesys chat and voice bots in APAC</span><span class="go">Read case study →</span></div></a></div>
+<div aria-hidden="true" class="peek"><b>10,000+ developers, $1M pipeline</b><span>Read case study →</span></div></div><div class="body"><span class="res">10,000+ developers, $1M pipeline</span><span class="t">Bringing developers to Genesys chat and voice bots in APAC</span><span class="go">Read case study →</span></div></a></div>
 </section>
 <footer>
 <span>© 2026 Janani Rangarajan · Open to relocation</span>

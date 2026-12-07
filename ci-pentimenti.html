@@ -307,6 +307,22 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
   body .stats3 .stat + .stat { border-left:0; border-top:1px solid var(--line); padding-left:0; }
   body .row.three { flex-direction:column; }
 }
+</style><style id="hover-css">
+.card { position:relative; transition:transform .22s ease, box-shadow .22s ease; will-change:transform; }
+.card .thumb { position:relative; overflow:hidden; }
+.card .peek { position:absolute; inset:auto 0 0 0; padding:14px 16px 12px; background:rgba(11,12,16,.88);
+  border-top:2px solid var(--amber); transform:translateY(101%); transition:transform .22s ease; pointer-events:none; }
+.card .peek b { display:block; font-size:22px; font-weight:700; color:var(--amber); line-height:1.1; }
+.card .peek span { font-size:13px; color:#E6E7EB; }
+@media (hover:hover) {
+  .card:hover, .card:focus-visible { transform:translateY(-6px) scale(1.03); box-shadow:0 14px 30px rgba(0,0,0,.55); z-index:2; outline:none; }
+  .card:hover .peek, .card:focus-visible .peek { transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card .peek { transition:none; }
+  .card:hover, .card:focus-visible { transform:none; }
+}
+.row { overflow-y:visible; padding-top:8px; padding-bottom:12px; }
 </style></head>
 <body>
 <div class="wrap">
@@ -325,13 +341,10 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="facts line"><span>Company: <b>A SaaSy Lassie Consulting for Pentimenti</b></span><span>My role: <b>PMM Consultant</b></span><span>Timeline: <b>Oct 2025 – present</b></span><span>Space: <b>RFP and Proposal Tech (Strategic Response Management)</b></span></div>
 </header>
 <section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>2</b><span>Deals closed because sales could articulate why we were better</span></div><div class="stat"><b>Weekly</b><span>Automated CI gathering</span></div><div class="stat"><b>0 to 1</b><span>CI function built from scratch</span></div></div></section>
-
-
 <section class="read" id="context"><h2>The challenge</h2><p>Pentimenti is a product that automates the workflow for bid identification and RFP response. I joined as its PMM Consultant through A SaaSy Lassie Consulting, setting up the entire PMM function from scratch, including the competitive intelligence stack.</p><p>With no competitive intelligence, sales had nothing to show prospects on why Pentimenti was better than the alternatives. Positioning was also being created from zero, without a clear view of how competitors were positioned.</p></section>
 <section class="read" id="role"><h2>My role</h2><p>Setting up the CI function: the automated bot, disseminating weekly intelligence, and using it to inform positioning</p><p class="with"><b>Worked with:</b> The founders and the sales team</p></section>
 <section class="band" id="approach">
 <h2>Approach: key decisions</h2>
-
 <ol class="dsteps"><li><h3>Automate collection from day one</h3><p>I set up an automated CI bot to gather competitive intelligence on a weekly basis, rather than doing it manually.</p><p class="why"><b>Why:</b> As a solo PMM, automating parts of my work was important to move faster and better.</p></li><li><h3>Use CI to build positioning</h3><p>As I was also working on Pentimenti's positioning, the CI helped shape it. I could focus on where Pentimenti had an edge and use that for a differentiated narrative.</p><p class="why"><b>Why:</b> As a small startup, clearly differentiated positioning helped us stand out in a cluttered market.</p></li><li><h3>Make it usable for sales immediately</h3><p>Sales received clear, specific points on why Pentimenti was better than each competitor, ready to use in conversations.</p><p class="why"><b>Why:</b> A startup's first few deals depend on the founder and early sellers articulating differentiation clearly.</p></li></ol>
 </section>
 <section id="built">
@@ -339,7 +352,6 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="legacy"><figure class="sample"><div class="doc"><div class="bar"><span>Weekly CI bot output: sections</span><b>Illustrative sample</b></div><div class="inner"><div aria-label="Weekly CI bot output: competitor moves, positioning watch, where we win, where we're vulnerable" class="brief" role="img"><div class="bin"><div class="bstart"><span>CI bot runs<br/>every week</span></div><div class="barr"></div><div class="bcards"><div class="bw"><span class="bi"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"></path><path d="M15 7h6v6"></path></svg></span><h4>Competitor moves</h4><p>New features, pricing changes, partnerships, and announcements</p></div><div class="bw"><span class="bi"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></span><h4>Positioning watch</h4><p>How competitors describe themselves and what they claim</p></div><div class="bw win"><span class="bi"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M5 12l5 5L20 7"></path></svg></span><h4>Where we win</h4><p>Our genuine advantages, with evidence</p></div><div class="bw"><span class="bi"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M12 3l10 18H2z"></path><path d="M12 10v5"></path><path d="M12 18h.01"></path></svg></span><h4>Where we're vulnerable</h4><p>Gaps to be aware of in deals</p></div></div></div></div></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure><figure class="sample"><div class="doc"><div class="bar"><span>Sales talking points: sample</span><b>Illustrative sample</b></div><div class="inner"><table><thead><tr><th>Competitor</th><th>Why we win</th></tr></thead><tbody><tr><td>Competitor A</td><td>We are agentic across the RFP response workflow; they handle only parts of the workflow</td></tr><tr><td>Competitor B</td><td>Our AI helps you arrive at a bid/no-bid decision in minutes, not months; they don't help you get there</td></tr></tbody></table></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure></div>
 </section>
 <section class="win" id="results">
-
 <div><h2>Results</h2><ul class="results"><li><span>Helped close 2 deals where sales could articulate and share details on why Pentimenti was better than specific competitors</span></li><li><span>Weekly automated CI in place, feeding both sales and positioning</span></li><li><span>Positioning built on competitive data rather than assumptions</span></li></ul></div>
 </section>
 <div class="pn">
@@ -348,7 +360,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </div>
 <section aria-labelledby="more">
 <h2 id="more">More from A SaaSy Lassie Consulting</h2>
-<div class="row three"><a class="card" href="growth-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(99d0f80fde1d.jpg) center/cover no-repeat"></div><div class="body"><span class="res">0 → €750K ARR</span><span class="t">Taking Pentimenti from 0 to €750K ARR</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: an analyst relations cadence with a monthly digest, quarterly updates and briefings" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div class="row three"><a class="card" href="growth-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(99d0f80fde1d.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>0 → €750K ARR</b><span>Read case study →</span></div></div><div class="body"><span class="res">0 → €750K ARR</span><span class="t">Taking Pentimenti from 0 to €750K ARR</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: an analyst relations cadence with a monthly digest, quarterly updates and briefings" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <g transform="translate(40 44)">
@@ -394,7 +406,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="620" y="344">Illustrative sample</text>
 </g>
 </svg>
-</div><div class="body"><span class="res">McKinsey follow-up</span><span class="t">Analyst relations for early-stage startups</span><span class="go">Read case study →</span></div></a><a class="card" href="pricing-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div aria-hidden="true" class="peek"><b>McKinsey follow-up</b><span>Read case study →</span></div></div><div class="body"><span class="res">McKinsey follow-up</span><span class="t">Analyst relations for early-stage startups</span><span class="go">Read case study →</span></div></a><a class="card" href="pricing-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <text fill="#F3F3F5" font-size="15" font-weight="600" x="40" y="52">Packaging and pricing</text>
@@ -425,7 +437,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="620" y="350">Illustrative sample</text>
 </g>
 </svg>
-</div><div class="body"><span class="res">20% faster paid conversion</span><span class="t">Pricing models for 0-to-1 startups</span><span class="go">Read case study →</span></div></a></div>
+<div aria-hidden="true" class="peek"><b>20% faster paid conversion</b><span>Read case study →</span></div></div><div class="body"><span class="res">20% faster paid conversion</span><span class="t">Pricing models for 0-to-1 startups</span><span class="go">Read case study →</span></div></a></div>
 </section>
 <footer>
 <span>© 2026 Janani Rangarajan · Open to relocation</span>

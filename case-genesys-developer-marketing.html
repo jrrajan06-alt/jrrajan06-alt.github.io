@@ -204,6 +204,22 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
   body .stats3 .stat + .stat { border-left:0; border-top:1px solid var(--line); padding-left:0; }
   body .row.three { flex-direction:column; }
 }
+</style><style id="hover-css">
+.card { position:relative; transition:transform .22s ease, box-shadow .22s ease; will-change:transform; }
+.card .thumb { position:relative; overflow:hidden; }
+.card .peek { position:absolute; inset:auto 0 0 0; padding:14px 16px 12px; background:rgba(11,12,16,.88);
+  border-top:2px solid var(--amber); transform:translateY(101%); transition:transform .22s ease; pointer-events:none; }
+.card .peek b { display:block; font-size:22px; font-weight:700; color:var(--amber); line-height:1.1; }
+.card .peek span { font-size:13px; color:#E6E7EB; }
+@media (hover:hover) {
+  .card:hover, .card:focus-visible { transform:translateY(-6px) scale(1.03); box-shadow:0 14px 30px rgba(0,0,0,.55); z-index:2; outline:none; }
+  .card:hover .peek, .card:focus-visible .peek { transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card .peek { transition:none; }
+  .card:hover, .card:focus-visible { transform:none; }
+}
+.row { overflow-y:visible; padding-top:8px; padding-bottom:12px; }
 </style></head>
 <body>
 <div class="wrap">
@@ -222,13 +238,10 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="facts line"><span>Company: <b>Genesys</b></span><span>My role: <b>Senior Marketing Manager</b></span><span>Timeline: <b>Aug 2024 – May 2025</b></span><span>Audience: <b>Enterprise IT teams, partner developers and AppFoundry developers in Asia</b></span></div>
 </header>
 <section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>10,000+</b><span>Developers onboarded in APAC</span></div><div class="stat"><b>$1M</b><span>Chat and voice bot pipeline</span></div><div class="stat"><b>9</b><span>Events in total</span></div></div></section>
-
-
 <section class="read" id="context"><h2>The challenge</h2><p>Genesys was evolving to become the CX stack for every organisation, IT vendor, ISV and GCC. It wanted developers to turn to Genesys chat and voice bots instead of integrating a third-party app.</p><p>There were too many chatbot and voice bot vendors. A typical CX tech stack was a CCaaS platform plus several smaller products for chatbots, voice bots, agent guidance, knowledge management and QA.</p></section>
 <section class="read" id="role"><h2>My role</h2><p>Developer marketing for APAC: the launch, plus the awareness and adoption programmes that followed it.</p><p class="with"><b>Worked with:</b> Developer relations, partners, sales, presales and product.</p></section>
 <section class="band" id="approach">
 <h2>Approach: key decisions</h2>
-
 <ol class="dsteps"><li><h3>One flagship launch</h3><p>Launched the developer programme as part of Genesys's annual event.</p><p class="why"><b>Why:</b> The annual event already brought together customers, partners and developers, so the launch reached the widest audience at once.</p></li><li><h3>Hackathons and community programmes</h3><p>Followed the launch with hackathons and community programmes, so developers built real bots.</p><p class="why"><b>Why:</b> Building hands-on turns awareness into adoption faster than content alone.</p></li><li><h3>Smaller events where developers already were</h3><p>Ran mini-events inside larger Genesys and partner events, plus a webinar series.</p><p class="why"><b>Why:</b> Meeting developers at events they already attended kept momentum going at a lower cost than standalone events.</p></li></ol>
 </section>
 <section id="built">
@@ -282,7 +295,6 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </div>
 </section>
 <section class="win" id="results">
-
 <div><h2>Results</h2><ul class="results"><li>Onboarded more than 10,000 developers across Asia</li><li>Added $1M in chat and voice bot pipeline through developer marketing</li><li>Ran 9 events: a flagship launch, hackathons, webinars, and mini-events within Genesys and partner events</li></ul></div>
 </section>
 <div class="pn">
@@ -291,7 +303,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </div>
 <section aria-labelledby="more">
 <h2 id="more">More from Genesys</h2>
-<div class="row three"><a class="card" href="positioning-genesys-bpo.html"><div class="thumb" style="background:#EFE9E1 url(bcbe357011a2.jpg) center/cover no-repeat"></div><div class="body"><span class="res">$7M BPO pipeline in 3 months</span><span class="t">Localized positioning for BPOs in Asia</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-genesys.html"><div class="thumb" style="background:#16171D"><svg aria-label="Genesys named a Leader in the 2025 Gartner Magic Quadrant for CCaaS and the Forrester Wave for CCaaS Platforms, Q2 2025" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div class="row three"><a class="card" href="positioning-genesys-bpo.html"><div class="thumb" style="background:#EFE9E1 url(bcbe357011a2.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>$7M BPO pipeline in 3 months</b><span>Read case study →</span></div></div><div class="body"><span class="res">$7M BPO pipeline in 3 months</span><span class="t">Localized positioning for BPOs in Asia</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-genesys.html"><div class="thumb" style="background:#16171D"><svg aria-label="Genesys named a Leader in the 2025 Gartner Magic Quadrant for CCaaS and the Forrester Wave for CCaaS Platforms, Q2 2025" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <g transform="translate(40 50)">
@@ -319,7 +331,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </g>
 </g>
 </svg>
-</div><div class="body"><span class="res">Leader in Gartner and Forrester</span><span class="t">Supporting a Leader position in the Gartner Magic Quadrant and Forrester Wave</span><span class="go">Read case study →</span></div></a><a class="card" href="research-genesys-orchestrator.html"><div class="thumb" style="background:#EFEDE8 url(1f8ef7799c49.jpg) center/cover no-repeat"></div><div class="body"><span class="res">Shaped agentic orchestration messaging</span><span class="t">Genesys' annual product and organization market strategy research</span><span class="go">Read case study →</span></div></a></div>
+<div aria-hidden="true" class="peek"><b>Leader in Gartner and Forrester</b><span>Read case study →</span></div></div><div class="body"><span class="res">Leader in Gartner and Forrester</span><span class="t">Supporting a Leader position in the Gartner Magic Quadrant and Forrester Wave</span><span class="go">Read case study →</span></div></a><a class="card" href="research-genesys-orchestrator.html"><div class="thumb" style="background:#EFEDE8 url(1f8ef7799c49.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>Shaped agentic orchestration messaging</b><span>Read case study →</span></div></div><div class="body"><span class="res">Shaped agentic orchestration messaging</span><span class="t">Genesys' annual product and organization market strategy research</span><span class="go">Read case study →</span></div></a></div>
 </section>
 <footer>
 <span>© 2026 Janani Rangarajan · Open to relocation</span>

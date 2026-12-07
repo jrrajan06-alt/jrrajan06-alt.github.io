@@ -313,6 +313,22 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
   body .stats3 .stat + .stat { border-left:0; border-top:1px solid var(--line); padding-left:0; }
   body .row.three { flex-direction:column; }
 }
+</style><style id="hover-css">
+.card { position:relative; transition:transform .22s ease, box-shadow .22s ease; will-change:transform; }
+.card .thumb { position:relative; overflow:hidden; }
+.card .peek { position:absolute; inset:auto 0 0 0; padding:14px 16px 12px; background:rgba(11,12,16,.88);
+  border-top:2px solid var(--amber); transform:translateY(101%); transition:transform .22s ease; pointer-events:none; }
+.card .peek b { display:block; font-size:22px; font-weight:700; color:var(--amber); line-height:1.1; }
+.card .peek span { font-size:13px; color:#E6E7EB; }
+@media (hover:hover) {
+  .card:hover, .card:focus-visible { transform:translateY(-6px) scale(1.03); box-shadow:0 14px 30px rgba(0,0,0,.55); z-index:2; outline:none; }
+  .card:hover .peek, .card:focus-visible .peek { transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card .peek { transition:none; }
+  .card:hover, .card:focus-visible { transform:none; }
+}
+.row { overflow-y:visible; padding-top:8px; padding-bottom:12px; }
 </style></head>
 <body>
 <div class="wrap">
@@ -331,13 +347,10 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="facts line"><span>Company: <b>Pentimenti and four other startups</b></span><span>My role: <b>PMM Consultant</b></span><span>Timeline: <b>Oct 2025 – present</b></span><span>Audience: <b>Industry analysts and research firms</b></span></div>
 </header>
 <section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>5</b><span>Startups with a structured analyst relations program</span></div><div class="stat"><b>McKinsey</b><span>Invited further discussions in the Strategic Response Management (SRM) space</span></div><div class="stat"><b>Monthly</b><span>Digests, plus broader quarterly updates and regular briefings</span></div></div></section>
-
-
 <section class="read" id="context"><h2>The challenge</h2><p>Through my PMM consulting practice, A SaaSy Lassie Consulting, I work with early-stage startups in procurement tech, climate tech, hospitality, cybersecurity, and ed-tech.</p><p>Startups rarely have what analysts usually look for: years of market presence, large customer bases, and big marketing budgets. The largest firms may not cover a category until it is established.</p><p>So the question was where to start, and what a young company could show that would make analysts want to keep talking.</p></section>
 <section class="read" id="role"><h2>My role</h2><p>Analyst relations for each startup: choosing which firms to approach, preparing briefings, and setting up the ongoing engagement structure</p><p class="with"><b>Worked with:</b> Startup founders, their customers, and the analysts</p></section>
 <section class="band" id="approach">
 <h2>Approach: key decisions</h2>
-
 <ol class="dsteps"><li><h3>Match the firm to the company's stage</h3><p>For smaller companies, I approach industry-specific firms and advisors such as Everest Group, Opus Research, and McKinsey. For scale-ups, I first identify the category, then approach IDC, Forrester, and Gartner.</p><p class="why"><b>Why:</b> Specialist firms are more open to young companies and know their niche well. The largest firms become worthwhile once a startup can clearly place itself in a category they cover.</p></li><li><h3>Look at where competitors are featured</h3><p>Part of choosing firms is checking which analysts already cover a startup's competitors.</p><p class="why"><b>Why:</b> If analysts are writing about your competitors, they are already researching your market and are likely to want your view too.</p></li><li><h3>Lead with what makes the company different</h3><p>Briefings focus on the startup's cutting-edge technology, the business problem it solves, and customer references. Bringing customers onto briefings helps most.</p><p class="why"><b>Why:</b> A young company can't compete on size, but it can show strong technology solving a real problem. Customers on the call make that proof credible.</p></li><li><h3>Set up a structure from day one</h3><p>Each startup gets regular briefings, a monthly digest, and broader quarterly updates.</p><p class="why"><b>Why:</b> This is the lesson I took from earlier roles: proactive, regular updates build analyst awareness much faster than one-off conversations.</p></li></ol>
 </section>
 <section id="built">
@@ -345,7 +358,6 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="legacy"><figure class="sample"><div class="doc"><div class="bar"><span>Analyst fit by company stage</span><b>Illustrative sample</b></div><div class="inner"><div aria-label="Analyst fit by company stage: early stage starts with industry-specific firms and advisors; scale-ups with a clear category approach IDC, Forrester, and Gartner; at any stage, firms already covering competitors" class="fit" role="img"><div class="fin"><div class="axis"><div class="ax ax1">Early stage, small team</div><div class="ax ax2">Scale-up with a clear category</div></div><div class="fcols"><div class="fc"><small>Where to start: industry-specific firms and advisors</small><div class="chips"><span class="chip">Everest Group</span><span class="chip">Opus Research</span><span class="chip">McKinsey</span></div><small>Why</small><p>More open to new vendors; deep knowledge of the niche</p></div><div class="fc fc2"><small>Where to start</small><div class="chips"><span class="chip">IDC</span><span class="chip">Forrester</span><span class="chip">Gartner</span></div><small>Why</small><p>Broad influence on enterprise shortlists</p></div></div><div class="any"><div class="anyl">Any stage</div><div class="anyb"><h4>Firms already covering competitors</h4><p>Already researching the market</p></div></div></div></div></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure><figure class="sample"><div class="doc"><div class="bar"><span>Startup analyst briefing: agenda</span><b>Illustrative sample</b></div><div class="inner"><ol class="slides"><li>Who we are and why now</li><li>The business problem we solve</li><li>Our technology and what makes it different</li><li>Live demo</li><li>Customer on the call: their results</li><li>Where we are going next</li><li>Questions for the analyst</li></ol></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure><figure class="sample"><div class="doc"><div class="bar"><span>Engagement structure</span><b>Illustrative sample</b></div><div class="inner"><div class="cal"><div><b>Monthly</b><ul><li>Analyst digest: product, customers, and news</li></ul></div><div><b>Regularly</b><ul><li>Briefings with priority analysts</li></ul></div><div><b>Quarterly</b><ul><li>Broader update on strategy and momentum</li></ul></div><div><b>Ongoing</b><ul><li>Track where competitors are featured</li></ul></div></div></div></div><figcaption>Illustrative sample; originals confidential.</figcaption></figure></div>
 </section>
 <section class="win" id="results">
-
 <div><h2>Results</h2><ul class="results"><li><span>A structured analyst relations program in place for five startups: regular briefings, monthly digests, and quarterly updates</span></li><li><span>McKinsey invited further discussions in the Strategic Response Management (SRM) space</span></li><li><span>Startups enter analyst conversations with a clear story: their technology, the problem they solve, and customer proof</span></li></ul></div>
 </section>
 <div class="pn">
@@ -354,7 +366,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </div>
 <section aria-labelledby="more">
 <h2 id="more">More from A SaaSy Lassie Consulting</h2>
-<div class="row three"><a class="card" href="growth-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(99d0f80fde1d.jpg) center/cover no-repeat"></div><div class="body"><span class="res">0 → €750K ARR</span><span class="t">Taking Pentimenti from 0 to €750K ARR</span><span class="go">Read case study →</span></div></a><a class="card" href="ci-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(10ae3b5cf5a6.jpg) center/cover no-repeat"></div><div class="body"><span class="res">2 deals closed</span><span class="t">Automated competitive intelligence for a procurement tech startup</span><span class="go">Read case study →</span></div></a><a class="card" href="pricing-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div class="row three"><a class="card" href="growth-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(99d0f80fde1d.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>0 → €750K ARR</b><span>Read case study →</span></div></div><div class="body"><span class="res">0 → €750K ARR</span><span class="t">Taking Pentimenti from 0 to €750K ARR</span><span class="go">Read case study →</span></div></a><a class="card" href="ci-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(10ae3b5cf5a6.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>2 deals closed</b><span>Read case study →</span></div></div><div class="body"><span class="res">2 deals closed</span><span class="t">Automated competitive intelligence for a procurement tech startup</span><span class="go">Read case study →</span></div></a><a class="card" href="pricing-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <text fill="#F3F3F5" font-size="15" font-weight="600" x="40" y="52">Packaging and pricing</text>
@@ -385,7 +397,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="620" y="350">Illustrative sample</text>
 </g>
 </svg>
-</div><div class="body"><span class="res">20% faster paid conversion</span><span class="t">Pricing models for 0-to-1 startups</span><span class="go">Read case study →</span></div></a></div>
+<div aria-hidden="true" class="peek"><b>20% faster paid conversion</b><span>Read case study →</span></div></div><div class="body"><span class="res">20% faster paid conversion</span><span class="t">Pricing models for 0-to-1 startups</span><span class="go">Read case study →</span></div></a></div>
 </section>
 <footer>
 <span>© 2026 Janani Rangarajan · Open to relocation</span>

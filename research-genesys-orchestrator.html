@@ -323,6 +323,22 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
   body .stats3 .stat + .stat { border-left:0; border-top:1px solid var(--line); padding-left:0; }
   body .row.three { flex-direction:column; }
 }
+</style><style id="hover-css">
+.card { position:relative; transition:transform .22s ease, box-shadow .22s ease; will-change:transform; }
+.card .thumb { position:relative; overflow:hidden; }
+.card .peek { position:absolute; inset:auto 0 0 0; padding:14px 16px 12px; background:rgba(11,12,16,.88);
+  border-top:2px solid var(--amber); transform:translateY(101%); transition:transform .22s ease; pointer-events:none; }
+.card .peek b { display:block; font-size:22px; font-weight:700; color:var(--amber); line-height:1.1; }
+.card .peek span { font-size:13px; color:#E6E7EB; }
+@media (hover:hover) {
+  .card:hover, .card:focus-visible { transform:translateY(-6px) scale(1.03); box-shadow:0 14px 30px rgba(0,0,0,.55); z-index:2; outline:none; }
+  .card:hover .peek, .card:focus-visible .peek { transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card, .card .peek { transition:none; }
+  .card:hover, .card:focus-visible { transform:none; }
+}
+.row { overflow-y:visible; padding-top:8px; padding-bottom:12px; }
 </style></head>
 <body>
 <div class="wrap">
@@ -341,13 +357,10 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="facts line"><span>Company: <b>Genesys</b></span><span>My role: <b>Senior Marketing Manager</b></span><span>Timeline: <b>Aug 2024 – May 2025</b></span><span>Audience: <b>Genesys Leadership</b></span></div>
 </header>
 <section aria-label="Headline results"><div class="stats stats3"><div class="stat"><b>Annual</b><span>Global product and organization strategy research</span></div><div class="stat"><b>Asia</b><span>Including India: learnings and positioning beta-test results I contributed</span></div><div class="stat"><b>Agentic</b><span>Orchestration messaging shaped by the study</span></div></div></section>
-
-
 <section class="read" id="context"><h2>The challenge</h2><p>Genesys sells contact centre and customer experience software worldwide. It has run this study for a long time, to always stay on top of market movements.</p><p>The research had to answer big questions each year: what the product strategy should be, how Genesys should position itself, which capabilities it was missing, and whether to build those capabilities or acquire companies that had them.</p></section>
 <section class="read" id="role"><h2>My role</h2><p>My contribution to the global study, including learnings from Asia and positioning beta tests run in the region</p><p class="with"><b>Worked with:</b> Sales and marketing in Asia, customers (for product feedback), CSMs, and solutions engineers</p></section>
 <section class="band" id="approach">
 <h2>Approach: key decisions</h2>
-
 <ol class="dsteps"><li><h3>Combine outside-in and inside-out views</h3><p>The research looked at external factors (market movement, analyst reports, and competitor consolidation) and internal ones: what was and wasn't working for GTM teams, what customers were saying through CS, and what solutions engineers saw as product strengths and gaps.</p><p class="why"><b>Why:</b> Neither view is enough alone. The market shows where things are heading; the field shows what's actually happening in deals.</p></li><li><h3>Connect the dots into decisions</h3><p>Findings were brought together into a larger picture: product strategy, positioning, missing capabilities, and whether to build or acquire.</p><p class="why"><b>Why:</b> Leadership needs choices, not just data.</p></li><li><h3>Test positioning with real buyers</h3><p>Positioning beta tests in Asia fed results into the global study. The <a href="ar-genesys.html">analyst relations case study</a> has a summary of what we tested.</p><p class="why"><b>Why:</b> Tested positioning is more convincing to leadership than opinion.</p></li></ol>
 </section>
 <section id="built">
@@ -355,7 +368,6 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <div class="legacy"><figure class="sample"><div class="doc"><div class="bar"><span>Research inputs</span><b>Recreated sample</b></div><div class="inner"><div aria-label="Research inputs. Outside-in: market movement showed where the market is heading; analyst reports showed how analysts see the market and vendors; competitor consolidation showed who is buying whom, and why. Inside-out: GTM teams showed what is and isn't working in deals; customer success showed what customers are saying; solutions engineering showed product strengths and gaps. All fed the global strategy study." class="pack" role="img"><div class="kin"><div class="rows"><div class="row"><div class="rlab"><b>Outside-in</b><small>The market</small></div><div class="kcards"><div class="kc"><h4>Market movement</h4><p>Where the market is heading</p></div><div class="kc"><h4>Analyst reports</h4><p>How analysts see the market and vendors</p></div><div class="kc"><h4>Competitor consolidation</h4><p>Who is buying whom, and why</p></div></div></div><div class="row"><div class="rlab"><b>Inside-out</b><small>The field</small></div><div class="kcards"><div class="kc"><h4>GTM teams</h4><p>What is and isn't working in deals</p></div><div class="kc"><h4>Customer success</h4><p>What customers are saying</p></div><div class="kc"><h4>Solutions engineering</h4><p>Product strengths and gaps</p></div></div></div></div><div class="karr"></div><div class="kend"><small>Fed into</small><b>Global strategy study</b></div></div></div></div></div><figcaption>Recreated sample; originals confidential.</figcaption></figure><figure class="sample"><div class="doc"><div class="bar"><span>Questions the research answered</span><b>Recreated sample</b></div><div class="inner"><div aria-label="Questions the research answered, in order: 1, what should the product strategy be? 2, how should we position ourselves? 3, which capabilities are we missing? 4, should we build them, or acquire companies that have them?" class="qflow" role="img"><div class="qin"><div class="q"><span>1</span><p>What should the product strategy be?</p></div><div class="qa"></div><div class="q"><span>2</span><p>How should we position ourselves?</p></div><div class="qa"></div><div class="q"><span>3</span><p>Which capabilities are we missing?</p></div><div class="qa"></div><div class="q last"><span>4</span><p>Should we build them, or acquire companies that have them?</p><div class="fork"><b>Build</b><b>Acquire</b></div></div></div></div></div></div><figcaption>Recreated sample; originals confidential.</figcaption></figure></div>
 </section>
 <section class="win" id="results">
-
 <div><h2>Results</h2><ul class="results"><li><span>Influenced Genesys's product strategy</span></li><li><span>Helped lead to the agentic orchestration messaging</span></li></ul></div>
 </section>
 <div class="pn">
@@ -364,7 +376,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </div>
 <section aria-labelledby="more">
 <h2 id="more">More from Genesys</h2>
-<div class="row three"><a class="card" href="positioning-genesys-bpo.html"><div class="thumb" style="background:#EFE9E1 url(bcbe357011a2.jpg) center/cover no-repeat"></div><div class="body"><span class="res">$7M BPO pipeline in 3 months</span><span class="t">Localized positioning for BPOs in Asia</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-genesys.html"><div class="thumb" style="background:#16171D"><svg aria-label="Genesys named a Leader in the 2025 Gartner Magic Quadrant for CCaaS and the Forrester Wave for CCaaS Platforms, Q2 2025" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div class="row three"><a class="card" href="positioning-genesys-bpo.html"><div class="thumb" style="background:#EFE9E1 url(bcbe357011a2.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>$7M BPO pipeline in 3 months</b><span>Read case study →</span></div></div><div class="body"><span class="res">$7M BPO pipeline in 3 months</span><span class="t">Localized positioning for BPOs in Asia</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-genesys.html"><div class="thumb" style="background:#16171D"><svg aria-label="Genesys named a Leader in the 2025 Gartner Magic Quadrant for CCaaS and the Forrester Wave for CCaaS Platforms, Q2 2025" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <g transform="translate(40 50)">
@@ -392,7 +404,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </g>
 </g>
 </svg>
-</div><div class="body"><span class="res">Leader in Gartner and Forrester</span><span class="t">Supporting a Leader position in the Gartner Magic Quadrant and Forrester Wave</span><span class="go">Read case study →</span></div></a><a class="card" href="case-genesys-developer-marketing.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: a developer programme running from one flagship launch to awareness and adoption, reaching 10,000+ developers" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div aria-hidden="true" class="peek"><b>Leader in Gartner and Forrester</b><span>Read case study →</span></div></div><div class="body"><span class="res">Leader in Gartner and Forrester</span><span class="t">Supporting a Leader position in the Gartner Magic Quadrant and Forrester Wave</span><span class="go">Read case study →</span></div></a><a class="card" href="case-genesys-developer-marketing.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: a developer programme running from one flagship launch to awareness and adoption, reaching 10,000+ developers" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#16171D" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <g transform="translate(36 46)">
@@ -432,7 +444,7 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="604" y="344">Illustrative sample</text>
 </g>
 </svg>
-</div><div class="body"><span class="res">10,000+ developers, $1M pipeline</span><span class="t">Bringing developers to Genesys chat and voice bots in APAC</span><span class="go">Read case study →</span></div></a></div>
+<div aria-hidden="true" class="peek"><b>10,000+ developers, $1M pipeline</b><span>Read case study →</span></div></div><div class="body"><span class="res">10,000+ developers, $1M pipeline</span><span class="t">Bringing developers to Genesys chat and voice bots in APAC</span><span class="go">Read case study →</span></div></a></div>
 </section>
 <footer>
 <span>© 2026 Janani Rangarajan · Open to relocation</span>
