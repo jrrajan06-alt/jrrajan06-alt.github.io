@@ -117,6 +117,31 @@
   #case-studies .shelf .row > .card { flex-basis:78vw; }
   #case-studies .shelf .nav-btn { display:none !important; }
 }
+</style><style id="bands-css">
+#case-studies .grp { border-top:0 !important; padding:0 !important; margin:0 0 14px !important; }
+#case-studies .band { display:grid; grid-template-columns:260px minmax(0,1fr); gap:28px; align-items:center;
+  border-radius:16px; padding:26px 28px; }
+#case-studies .grp:nth-of-type(odd) .band { background:#0E1A33; }
+#case-studies .grp:nth-of-type(even) .band { background:#0B2A2A; }
+#case-studies .band-info .shelf-head { flex-direction:column; align-items:flex-start; gap:8px; margin:0 0 10px; }
+#case-studies .band-info p { margin:0; font-size:15px; line-height:1.55; color:#A3AEC6; }
+#case-studies .grp:nth-of-type(even) .band-info p { color:#A9CFC4; }
+#case-studies .band .shelf .row > .card { flex:0 0 calc((100% - 28px) / 3); min-width:220px; }
+#case-studies .grp:nth-of-type(odd) .band .card { background:#14223F; }
+#case-studies .grp:nth-of-type(even) .band .card { background:#103636; }
+#case-studies .grp:nth-of-type(odd) .shelf.can-next::after { background:linear-gradient(90deg, rgba(14,26,51,0), #0E1A33); }
+#case-studies .grp:nth-of-type(even) .shelf.can-next::after { background:linear-gradient(90deg, rgba(11,42,42,0), #0B2A2A); }
+#case-studies .band.solo .shelf .row { overflow:visible; }
+#case-studies .band.solo .shelf .row > .card { flex:1 1 auto; min-width:0; flex-direction:row; }
+#case-studies .band.solo .card .thumb { flex:0 0 46%; aspect-ratio:auto; min-height:200px; height:auto; }
+#case-studies .band.solo .card .body { justify-content:center; padding:22px 26px; }
+#case-studies .band.solo .card .res { font-size:26px; }
+#case-studies .band.solo .card .t { flex:0 0 auto; font-size:17px; }
+@media (max-width:900px) {
+  #case-studies .band.solo .shelf .row > .card { flex-direction:column; }
+  #case-studies .band.solo .card .thumb { flex:none; min-height:0; }
+  #case-studies .band { grid-template-columns:minmax(0,1fr); gap:14px; padding:20px; }
+}
 </style></head>
 <body>
 <div class="wrap">
@@ -152,10 +177,8 @@
 </div>
 </section>
 <section aria-labelledby="cs" id="case-studies">
-
-<div class="grp"><div class="shelf-head"><h3 id="cs">Case studies</h3><span class="count">4 case studies</span></div><div class="shelf"><button aria-label="Scroll Case studies left" class="nav-btn prev" type="button">‹</button><div class="row"><a class="card" href="growth-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(99d0f80fde1d.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>0 → €750K ARR</b><span>Read case study →</span></div></div><div class="body"><span class="res">0 → €750K ARR</span><span class="t">Taking Pentimenti from 0 to €750K ARR</span><span class="go">Read case study →</span></div></a>
-<a class="card" href="ci-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(10ae3b5cf5a6.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>2 deals closed</b><span>Read case study →</span></div></div><div class="body"><span class="res">2 deals closed</span><span class="t">Automated competitive intelligence for a procurement tech startup</span><span class="go">Read case study →</span></div></a>
-<a class="card" href="ar-startups.html"><div class="thumb" style="background:#0F1729"><svg aria-label="Illustrative sample: an analyst relations cadence with a monthly digest, quarterly updates and briefings" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<h2 id="cs">Case studies</h2>
+<div class="grp"><div class="band solo"><div class="band-info"><div class="shelf-head"><h3>Growth and positioning</h3><span class="count">1 case study</span></div><p>Taking Pentimenti from 0 to €750K ARR.</p></div><div class="shelf"><button aria-label="Scroll Growth and positioning left" class="nav-btn prev" type="button">‹</button><div class="row"><a class="card" href="growth-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(99d0f80fde1d.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>0 → €750K ARR</b><span>Read case study →</span></div></div><div class="body"><span class="res">0 → €750K ARR</span><span class="t">Taking Pentimenti from 0 to €750K ARR</span><span class="go">Read case study →</span></div></a></div><button aria-label="Scroll Growth and positioning right" class="nav-btn next" type="button">›</button></div></div></div><div class="grp"><div class="band solo"><div class="band-info"><div class="shelf-head"><h3>Competitive intelligence</h3><span class="count">1 case study</span></div><p>Automated competitive intelligence that helped close 2 deals.</p></div><div class="shelf"><button aria-label="Scroll Competitive intelligence left" class="nav-btn prev" type="button">‹</button><div class="row"><a class="card" href="ci-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(10ae3b5cf5a6.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>2 deals closed</b><span>Read case study →</span></div></div><div class="body"><span class="res">2 deals closed</span><span class="t">Automated competitive intelligence for a procurement tech startup</span><span class="go">Read case study →</span></div></a></div><button aria-label="Scroll Competitive intelligence right" class="nav-btn next" type="button">›</button></div></div></div><div class="grp"><div class="band"><div class="band-info"><div class="shelf-head"><h3>Analyst relations and pricing</h3><span class="count">2 case studies</span></div><p>Analyst relations and pricing models for early-stage startups.</p></div><div class="shelf"><button aria-label="Scroll Analyst relations and pricing left" class="nav-btn prev" type="button">‹</button><div class="row"><a class="card" href="ar-startups.html"><div class="thumb" style="background:#0F1729"><svg aria-label="Illustrative sample: an analyst relations cadence with a monthly digest, quarterly updates and briefings" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#0F1729" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <!-- Digest document -->
@@ -203,8 +226,7 @@
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="620" y="344">Illustrative sample</text>
 </g>
 </svg>
-<div aria-hidden="true" class="peek"><b>McKinsey follow-up</b><span>Read case study →</span></div></div><div class="body"><span class="res">McKinsey follow-up</span><span class="t">Analyst relations for early-stage startups</span><span class="go">Read case study →</span></div></a>
-<a class="card" href="pricing-startups.html"><div class="thumb" style="background:#0F1729"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<div aria-hidden="true" class="peek"><b>McKinsey follow-up</b><span>Read case study →</span></div></div><div class="body"><span class="res">McKinsey follow-up</span><span class="t">Analyst relations for early-stage startups</span><span class="go">Read case study →</span></div></a><a class="card" href="pricing-startups.html"><div class="thumb" style="background:#0F1729"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
 <rect fill="#0F1729" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <text fill="#F3F3F5" font-size="15" font-weight="600" x="40" y="52">Packaging and pricing</text>
@@ -238,8 +260,7 @@
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="620" y="350">Illustrative sample</text>
 </g>
 </svg>
-<div aria-hidden="true" class="peek"><b>20% faster paid conversion</b><span>Read case study →</span></div></div><div class="body"><span class="res">20% faster paid conversion</span><span class="t">Pricing models for 0-to-1 startups</span><span class="go">Read case study →</span></div></a></div><button aria-label="Scroll Case studies right" class="nav-btn next" type="button">›</button></div></div>
-</section>
+<div aria-hidden="true" class="peek"><b>20% faster paid conversion</b><span>Read case study →</span></div></div><div class="body"><span class="res">20% faster paid conversion</span><span class="t">Pricing models for 0-to-1 startups</span><span class="go">Read case study →</span></div></a></div><button aria-label="Scroll Analyst relations and pricing right" class="nav-btn next" type="button">›</button></div></div></div></section>
 <section aria-labelledby="cl">
 <h2 id="cl">Clients</h2>
 <div class="clients">
