@@ -142,6 +142,26 @@
   #case-studies .band.solo .card .thumb { flex:none; min-height:0; }
   #case-studies .band { grid-template-columns:minmax(0,1fr); gap:14px; padding:20px; }
 }
+</style><style id="lightbox-css">
+.media-grid figure img { width:100%; aspect-ratio:4/3; object-fit:contain; display:block; cursor:zoom-in; transition:opacity .15s; }
+.media-grid figure img:hover, .media-grid figure img:focus-visible { opacity:.9; outline:2px solid var(--amber); outline-offset:-2px; }
+.media-grid figure { position:relative; }
+.media-grid figure .zoom { position:absolute; top:10px; right:10px; background:rgba(7,9,14,.8); color:var(--amber);
+  font-size:12px; padding:4px 9px; border-radius:20px; pointer-events:none; opacity:0; transition:opacity .15s; }
+.media-grid figure:hover .zoom, .media-grid figure:focus-within .zoom { opacity:1; }
+@media (hover:none) { .media-grid figure .zoom { opacity:1; } }
+.lb { position:fixed; inset:0; background:rgba(4,6,10,.92); display:none; align-items:center; justify-content:center;
+  flex-direction:column; gap:14px; padding:4vh 4vw; z-index:50; cursor:zoom-out; }
+.lb.open { display:flex; }
+.lb img { max-width:100%; max-height:84vh; object-fit:contain; border-radius:8px; background:#FFFFFF; box-shadow:0 20px 60px rgba(0,0,0,.6); }
+.lb p { margin:0; color:#D9DAE0; font-size:15px; text-align:center; }
+.lb .nv { position:absolute; top:50%; transform:translateY(-50%); width:48px; height:48px; border-radius:50%; border:1px solid var(--slot);
+  background:rgba(7,9,14,.85); color:var(--amber); font-size:26px; cursor:pointer; }
+.lb .nv.p { left:18px; } .lb .nv.n { right:18px; }
+.lb .nv:hover, .lb .nv:focus-visible { background:var(--amber); color:var(--bg); outline:none; }
+.lb.single .nv { display:none; }
+.lb .x { position:absolute; top:18px; right:22px; width:42px; height:42px; border-radius:50%; border:1px solid var(--slot);
+  background:rgba(7,9,14,.85); color:var(--text); font-size:22px; cursor:pointer; }
 </style></head>
 <body>
 <div class="wrap">
@@ -275,8 +295,8 @@
 <h2 id="md">Media</h2>
 <p style="margin:-6px 0 16px;color:#C5C6CE;font-size:15px">Customer stories I wrote for Pentimenti.</p>
 <div class="media-grid">
-<figure><img alt="Pentimenti customer story page for Darize" src="5be1f8416688.jpg"/><figcaption>Darize customer story, written for Pentimenti</figcaption></figure>
-<figure><img alt="Pentimenti customer story page for GlobalConnect" src="ad5d8b4783a4.jpg"/><figcaption>GlobalConnect customer story, written for Pentimenti</figcaption></figure>
+<figure><img alt="Pentimenti customer story page for Darize" src="5be1f8416688.jpg"/><span aria-hidden="true" class="zoom">Click to enlarge</span><figcaption>Darize customer story, written for Pentimenti</figcaption></figure>
+<figure><img alt="Pentimenti customer story page for GlobalConnect" src="ad5d8b4783a4.jpg"/><span aria-hidden="true" class="zoom">Click to enlarge</span><figcaption>GlobalConnect customer story, written for Pentimenti</figcaption></figure>
 </div>
 </section>
 <section aria-labelledby="oo">
@@ -312,6 +332,41 @@
     row.addEventListener('scroll', upd, {passive:true});
     window.addEventListener('resize', upd);
     upd();
+  });
+})();
+</script><script>
+(function(){
+  var lb = document.createElement('div'); lb.className = 'lb'; lb.setAttribute('role','dialog'); lb.setAttribute('aria-modal','true');
+  lb.innerHTML = '<button type="button" class="x" aria-label="Close">×</button><button type="button" class="nv p" aria-label="Previous image">‹</button><img alt=""><p></p><button type="button" class="nv n" aria-label="Next image">›</button>';
+  document.body.appendChild(lb);
+  var big = lb.querySelector('img'), cap = lb.querySelector('p'), last = null, idx = 0;
+  var all = Array.prototype.slice.call(document.querySelectorAll('.media-grid figure img'));
+  if (all.length < 2) lb.classList.add('single');
+  function show(i){
+    idx = (i + all.length) % all.length; var img = all[idx];
+    big.src = img.src; big.alt = img.alt;
+    var fc = img.closest('figure').querySelector('figcaption');
+    cap.textContent = (fc ? fc.textContent : '') + (all.length > 1 ? '  ·  ' + (idx + 1) + ' of ' + all.length : '');
+  }
+  function open(img){
+    last = img; show(all.indexOf(img));
+    lb.classList.add('open'); lb.querySelector('.x').focus();
+  }
+  lb.querySelector('.p').addEventListener('click', function(e){ e.stopPropagation(); show(idx - 1); });
+  lb.querySelector('.n').addEventListener('click', function(e){ e.stopPropagation(); show(idx + 1); });
+  big.addEventListener('click', function(e){ e.stopPropagation(); show(idx + 1); });
+  function close(){ lb.classList.remove('open'); if (last) last.focus(); }
+  document.querySelectorAll('.media-grid figure img').forEach(function(img){
+    img.tabIndex = 0; img.setAttribute('role','button');
+    img.addEventListener('click', function(){ open(img); });
+    img.addEventListener('keydown', function(e){ if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+  });
+  lb.addEventListener('click', close);
+  document.addEventListener('keydown', function(e){
+    if (!lb.classList.contains('open')) return;
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowRight') show(idx + 1);
+    if (e.key === 'ArrowLeft') show(idx - 1);
   });
 })();
 </script></body>
