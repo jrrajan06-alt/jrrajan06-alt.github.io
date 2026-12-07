@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
-  :root { --bg:#0B0C10; --panel:#15161C; --card:#1C1D24; --slot:#2A2C35; --line:#1E2028; --text:#F3F3F5; --soft:#D9DAE0; --muted:#A9ABB5; --amber:#F5B83D; }
+  :root { --bg:#07090E; --panel:#0E1526; --card:#121C31; --slot:#1C2A47; --line:#18233A; --text:#F3F3F5; --soft:#D9DAE0; --muted:#A3AEC6; --amber:#4FE0B6; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font-family:Outfit, system-ui, sans-serif; }
   a { color:inherit; text-decoration:none; }
@@ -19,9 +19,9 @@
   nav .links { display:flex; gap:22px; flex-wrap:wrap; font-size:14px; color:#C5C6CE; }
   nav .links a { display:inline-flex; align-items:center; min-height:44px; }
   nav .links .on { color:var(--amber); }
-  .hero { position:relative; background:#121319; border-bottom:1px solid var(--line); overflow:hidden; }
+  .hero { position:relative; background:#0C1322; border-bottom:1px solid var(--line); overflow:hidden; }
   .hero .media { position:absolute; top:0; right:0; bottom:0; width:46%; background:var(--slot); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; color:#9EA1AC; font-size:13px; }
-  .hero .media::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, #121319 0%, rgba(18,19,25,0.55) 18%, rgba(18,19,25,0) 45%); }
+  .hero .media::before { content:""; position:absolute; inset:0; background:linear-gradient(90deg, #0C1322 0%, rgba(18,19,25,0.55) 18%, rgba(18,19,25,0) 45%); }
   .hero .inner { position:relative; padding:48px 32px 44px; max-width:1240px; margin:0 auto; }
   .hero .copy { max-width:56%; }
   .crumb { font-size:13px; color:var(--muted); margin-bottom:18px; }
@@ -45,19 +45,19 @@
   .card .go { font-size:13px; color:var(--muted); }
   .clients { display:flex; flex-wrap:wrap; gap:12px; }
   .client { background:var(--card); border-radius:10px; padding:14px 18px; font-size:14px; color:#C5C6CE; display:flex; align-items:center; gap:10px; }
-  .client .pm { font-weight:600; font-size:17px; color:#FF5A1F; }
+  .client .pm { font-weight:600; font-size:17px; color:#3D7BFF; }
   .client small { color:var(--muted); font-size:12px; }
   .media-grid { display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:16px; }
   .media-grid figure { margin:0; background:var(--card); border-radius:10px; overflow:hidden; }
   .media-grid img { display:block; width:100%; aspect-ratio:16/10; object-fit:cover; object-position:top left; }
   .media-grid figcaption { padding:12px 14px; font-size:14px; color:#C5C6CE; }
   .orgs { display:flex; gap:12px; overflow-x:auto; padding-bottom:8px; }
-  .org { flex:0 0 190px; aspect-ratio:16/10; border-radius:10px; padding:14px; display:flex; flex-direction:column; justify-content:space-between; color:#0B0C10; }
+  .org { flex:0 0 190px; aspect-ratio:16/10; border-radius:10px; padding:14px; display:flex; flex-direction:column; justify-content:space-between; color:#07090E; }
   .org .lg { font-size:11px; font-weight:600; opacity:.65; }
   .org .nm { font-size:17px; font-weight:600; line-height:1.15; }
   footer { border-top:1px solid var(--line); padding:24px 0 40px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; font-size:14px; color:var(--muted); }
   footer .l { display:flex; gap:20px; }
-  .note { position:fixed; bottom:16px; right:16px; background:#F5B83D; color:#0B0C10; font-size:12px; font-weight:600; padding:6px 12px; border-radius:999px; }
+  .note { position:fixed; bottom:16px; right:16px; background:#4FE0B6; color:#07090E; font-size:12px; font-weight:600; padding:6px 12px; border-radius:999px; }
   @media (max-width: 760px) {
     .hero .media { position:relative; width:100%; height:200px; }
     .hero .media::before { display:none; }
@@ -67,14 +67,14 @@
   }
 
   .cs-hero { position:relative; height:clamp(220px, 34vw, 420px); background:#EFE6DF url(99d0f80fde1d.jpg) center 30%/cover no-repeat; }
-  .cs-hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,12,16,0) 40%, #0B0C10 100%); }
+  .cs-hero::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(11,12,16,0) 40%, #07090E 100%); }
   .cs-head { position:relative; margin-top:-90px; }
   .tags { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 12px; }
-  .tag { font-size:13px; padding:5px 12px; border-radius:999px; background:#262832; color:#D9DAE0; }
+  .tag { font-size:13px; padding:5px 12px; border-radius:999px; background:#1A2640; color:#D9DAE0; }
   .cs-head h1 { font-size:clamp(32px, 4.4vw, 52px); font-weight:600; letter-spacing:-0.03em; line-height:1.05; margin:0 0 14px; max-width:900px; text-wrap:balance; }
   .lede { font-size:18px; line-height:1.6; color:var(--soft); max-width:760px; margin:0 0 22px; }
   .facts { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:10px; overflow:hidden; }
-  .facts div { background:#121319; padding:14px 16px; }
+  .facts div { background:#0C1322; padding:14px 16px; }
   .facts dt { font-size:12px; color:var(--muted); margin-bottom:4px; }
   .facts dd { margin:0; font-size:15px; line-height:1.4; }
   .stats3 { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:12px; }
@@ -93,7 +93,7 @@
   .role p { margin:0; font-size:15px; line-height:1.55; color:var(--soft); }
   .steps { list-style:none; margin:0; padding:0; counter-reset:s; }
   .steps li { counter-increment:s; display:grid; grid-template-columns:56px minmax(0,1fr); gap:6px 16px; padding:18px 0; border-bottom:1px solid var(--line); }
-  .steps li::before { content:counter(s); font-size:34px; font-weight:600; line-height:1; color:#0B0C10; -webkit-text-stroke:1.5px #6B6E7A; grid-row:span 3; }
+  .steps li::before { content:counter(s); font-size:34px; font-weight:600; line-height:1; color:#07090E; -webkit-text-stroke:1.5px #6B6E7A; grid-row:span 3; }
   .steps h3 { margin:0; font-size:18px; font-weight:600; }
   .steps p { margin:0; font-size:15px; line-height:1.55; color:var(--soft); }
   .steps .why { color:#C5C6CE; }
@@ -102,7 +102,7 @@
   .tbl { background:var(--card); border-radius:10px; padding:18px; }
   .tbl table { width:100%; border-collapse:collapse; font-size:15px; }
   .tbl th { text-align:left; font-size:12px; color:var(--muted); font-weight:500; padding:0 0 10px; }
-  .tbl td { padding:11px 0; border-top:1px solid #2A2C35; vertical-align:top; }
+  .tbl td { padding:11px 0; border-top:1px solid #1C2A47; vertical-align:top; }
   .tbl td:first-child { font-weight:600; width:38%; }
   .tbl td:last-child { color:var(--soft); }
   .tbl small, figure.shot figcaption { display:block; font-size:12px; color:var(--muted); margin-top:10px; }
@@ -111,7 +111,7 @@
   figure.shot figcaption { padding:0 14px 12px; }
   .results { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:minmax(0,1fr); gap:0; }
   .results li { display:flex; gap:10px; font-size:16px; line-height:1.5; color:var(--soft); padding:10px 0; border-bottom:1px solid var(--line); }
-  .results li::before { content:""; flex:0 0 18px; height:18px; margin-top:3px; border-radius:50%; background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='%230B0C10' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat; }
+  .results li::before { content:""; flex:0 0 18px; height:18px; margin-top:3px; border-radius:50%; background:var(--amber) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.5 2.5L13 6.5' fill='none' stroke='%2307090E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat; }
   .pn { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; border-top:1px solid var(--line); padding-top:18px; }
   .pn a { display:flex; flex-direction:column; gap:4px; max-width:46%; }
   .pn small { font-size:12px; color:var(--muted); }
@@ -123,39 +123,39 @@
     .pn a { max-width:100%; }
   }
 
-  .gl { margin:0; padding-left:18px; font-size:15px; line-height:1.5; color:#0B0C10; }
+  .gl { margin:0; padding-left:18px; font-size:15px; line-height:1.5; color:#07090E; }
   .gl li { margin:0 0 4px; }
-  .gl li::marker { color:#0B0C10; }
+  .gl li::marker { color:#07090E; }
 
   .flow { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:28px; }
   .flow-step { position:relative; background:var(--card); border-radius:14px; padding:20px; }
-  .flow-step:not(:last-child)::after { content:""; position:absolute; top:38px; right:-24px; width:20px; height:20px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h13M11 5l5 5-5 5' fill='none' stroke='%23F5B83D' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; }
+  .flow-step:not(:last-child)::after { content:""; position:absolute; top:38px; right:-24px; width:20px; height:20px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 10h13M11 5l5 5-5 5' fill='none' stroke='%234FE0B6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat; }
   .fs-top { display:flex; align-items:center; gap:10px; margin-bottom:14px; }
-  .fs-n { width:36px; height:36px; border-radius:50%; background:var(--amber); color:#0B0C10; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:16px; }
+  .fs-n { width:36px; height:36px; border-radius:50%; background:var(--amber); color:#07090E; font-weight:700; display:flex; align-items:center; justify-content:center; font-size:16px; }
   .fs-ic { width:26px; height:26px; fill:none; stroke:#C5C6CE; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; }
   .flow-step h3 { margin:0 0 8px; font-size:17px; font-weight:600; line-height:1.3; }
   .flow-step > p { margin:0; font-size:14.5px; line-height:1.55; color:var(--soft); }
   .why { margin-left:auto; position:relative; }
   .why summary { list-style:none; cursor:pointer; width:28px; height:28px; border-radius:50%; border:1.5px solid var(--amber); color:var(--amber); font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; }
   .why summary::-webkit-details-marker { display:none; }
-  .why summary:hover, .why[open] summary { background:var(--amber); color:#0B0C10; }
-  .why p { position:absolute; right:0; top:36px; z-index:5; width:min(280px, 70vw); margin:0; background:#F3F1EC; color:#16171D; font-size:14px; line-height:1.5; padding:12px 14px; border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,.45); }
+  .why summary:hover, .why[open] summary { background:var(--amber); color:#07090E; }
+  .why p { position:absolute; right:0; top:36px; z-index:5; width:min(280px, 70vw); margin:0; background:#F3F1EC; color:#0F1729; font-size:14px; line-height:1.5; padding:12px 14px; border-radius:10px; box-shadow:0 10px 30px rgba(0,0,0,.45); }
   .why p::before { content:"Why: "; font-weight:700; }
   @media (max-width: 760px) { .flow { grid-template-columns:minmax(0,1fr); gap:14px; } .flow-step:not(:last-child)::after { top:auto; bottom:-17px; right:auto; left:50%; transform:translateX(-50%) rotate(90deg); } }
   /* Colour pass */
   .stats3 .stat:first-child { background:var(--amber); }
-  .stats3 .stat:first-child b, .stats3 .stat:first-child span { color:#0B0C10; }
+  .stats3 .stat:first-child b, .stats3 .stat:first-child span { color:#07090E; }
   .glance div:nth-child(1) { background:#1F1A2E; } .glance div:nth-child(1) h3 { color:#B9A8FF; }
-  .glance div:nth-child(2) { background:#13242B; } .glance div:nth-child(2) h3 { color:#7EC8E3; }
-  .glance div:nth-child(3) { background:var(--amber); } .glance div:nth-child(3) h3, .glance div:nth-child(3) p { color:#0B0C10; }
+  .glance div:nth-child(2) { background:#13242B; } .glance div:nth-child(2) h3 { color:#6FA8FF; }
+  .glance div:nth-child(3) { background:var(--amber); } .glance div:nth-child(3) h3, .glance div:nth-child(3) p { color:#07090E; }
   .ctx { background:var(--card); border-radius:12px; padding:22px; }
-  .ctx.problem { background:#2A1716; } .ctx.problem h2 { color:#F28C6B; }
-  .role div:first-child { background:#13242B; border-color:#1D3A44; } .role div:first-child .lbl { color:#7EC8E3; }
+  .ctx.problem { background:#2A1716; } .ctx.problem h2 { color:#3D7BFF; }
+  .role div:first-child { background:#13242B; border-color:#1D3A44; } .role div:first-child .lbl { color:#6FA8FF; }
   .steps li::before { -webkit-text-stroke:1.5px var(--amber); }
-  .band { background:#121319; border-radius:16px; padding:28px; }
-  .win { background:linear-gradient(135deg, #2B2210 0%, #1C1D24 60%); border:1px solid #5C4517; border-radius:16px; padding:28px; display:grid; grid-template-columns:minmax(0,0.8fr) minmax(0,2fr); gap:28px; align-items:start; }
+  .band { background:#0C1322; border-radius:16px; padding:28px; }
+  .win { background:linear-gradient(135deg, #2B2210 0%, #121C31 60%); border:1px solid #5C4517; border-radius:16px; padding:28px; display:grid; grid-template-columns:minmax(0,0.8fr) minmax(0,2fr); gap:28px; align-items:start; }
   .win .big b { display:block; font-size:clamp(40px, 5vw, 64px); font-weight:600; letter-spacing:-0.03em; color:var(--amber); line-height:1; }
-  .win .big span { display:block; font-size:15px; color:#E9D9B5; margin-top:8px; }
+  .win .big span { display:block; font-size:15px; color:#C9DAF8; margin-top:8px; }
   .win h2 { color:var(--amber); }
   .win .results li { border-color:#3A3220; color:#F3F3F5; }
   @media (max-width: 760px) { .win { grid-template-columns:minmax(0,1fr); } }
@@ -260,78 +260,78 @@ body .row.three > .card { flex:1 1 0; min-width:0; max-width:none; width:auto; }
 </div>
 <section aria-labelledby="more">
 <h2 id="more">More from A SaaSy Lassie Consulting</h2>
-<div class="row three"><a class="card" href="ci-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(10ae3b5cf5a6.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>2 deals closed</b><span>Read case study →</span></div></div><div class="body"><span class="res">2 deals closed</span><span class="t">Automated competitive intelligence for a procurement tech startup</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: an analyst relations cadence with a monthly digest, quarterly updates and briefings" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
-<rect fill="#16171D" height="360" width="640"></rect>
+<div class="row three"><a class="card" href="ci-pentimenti.html"><div class="thumb" style="background:#EFE6DF url(10ae3b5cf5a6.jpg) center/cover no-repeat"><div aria-hidden="true" class="peek"><b>2 deals closed</b><span>Read case study →</span></div></div><div class="body"><span class="res">2 deals closed</span><span class="t">Automated competitive intelligence for a procurement tech startup</span><span class="go">Read case study →</span></div></a><a class="card" href="ar-startups.html"><div class="thumb" style="background:#0F1729"><svg aria-label="Illustrative sample: an analyst relations cadence with a monthly digest, quarterly updates and briefings" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#0F1729" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <g transform="translate(40 44)">
 <rect fill="#F3F1EC" height="272" rx="14" width="230"></rect>
-<rect fill="#F5B83D" height="20" rx="10" width="76" x="20" y="22"></rect>
-<text fill="#16171D" font-size="11" font-weight="600" text-anchor="middle" x="58" y="36">Monthly</text>
-<text fill="#16171D" font-size="18" font-weight="600" x="20" y="72">Analyst digest</text>
+<rect fill="#4FE0B6" height="20" rx="10" width="76" x="20" y="22"></rect>
+<text fill="#0F1729" font-size="11" font-weight="600" text-anchor="middle" x="58" y="36">Monthly</text>
+<text fill="#0F1729" font-size="18" font-weight="600" x="20" y="72">Analyst digest</text>
 <text fill="#6B6E78" font-size="12" x="20" y="92">Product, customers, market</text>
 <rect fill="#D9D6CF" height="8" rx="4" width="190" x="20" y="112"></rect>
 <rect fill="#D9D6CF" height="8" rx="4" width="160" x="20" y="128"></rect>
 <rect fill="#D9D6CF" height="8" rx="4" width="176" x="20" y="144"></rect>
 <rect fill="#E7E3DA" height="58" rx="8" width="88" x="20" y="172"></rect>
-<text fill="#16171D" font-size="18" font-weight="600" x="32" y="198">+3</text>
+<text fill="#0F1729" font-size="18" font-weight="600" x="32" y="198">+3</text>
 <text fill="#6B6E78" font-size="10" x="32" y="216">new customers</text>
 <rect fill="#E7E3DA" height="58" rx="8" width="90" x="120" y="172"></rect>
-<text fill="#16171D" font-size="18" font-weight="600" x="132" y="198">1</text>
+<text fill="#0F1729" font-size="18" font-weight="600" x="132" y="198">1</text>
 <text fill="#6B6E78" font-size="10" x="132" y="216">new release</text>
 <rect fill="#D9D6CF" height="8" rx="4" width="120" x="20" y="244"></rect>
 </g>
 <g transform="translate(310 60)">
 <text fill="#F3F3F5" font-size="15" font-weight="600" x="0" y="0">Analyst relations cadence</text>
-<line stroke="#3A3C46" stroke-width="2" x1="10" x2="10" y1="38" y2="226"></line>
+<line stroke="#2A3A5C" stroke-width="2" x1="10" x2="10" y1="38" y2="226"></line>
 <g transform="translate(0 38)">
-<circle cx="10" cy="0" fill="#F5B83D" r="8"></circle>
+<circle cx="10" cy="0" fill="#4FE0B6" r="8"></circle>
 <text fill="#F3F3F5" font-size="14" font-weight="600" x="32" y="-2">Monthly digest</text>
-<text fill="#A9ABB5" font-size="12" x="32" y="16">Short update to each firm</text>
+<text fill="#A3AEC6" font-size="12" x="32" y="16">Short update to each firm</text>
 </g>
 <g transform="translate(0 102)">
-<circle cx="10" cy="0" fill="#16171D" r="8" stroke="#F5B83D" stroke-width="3"></circle>
+<circle cx="10" cy="0" fill="#0F1729" r="8" stroke="#4FE0B6" stroke-width="3"></circle>
 <text fill="#F3F3F5" font-size="14" font-weight="600" x="32" y="-2">Quarterly update</text>
-<text fill="#A9ABB5" font-size="12" x="32" y="16">Roadmap and market view</text>
+<text fill="#A3AEC6" font-size="12" x="32" y="16">Roadmap and market view</text>
 </g>
 <g transform="translate(0 166)">
-<circle cx="10" cy="0" fill="#16171D" r="8" stroke="#F5B83D" stroke-width="3"></circle>
+<circle cx="10" cy="0" fill="#0F1729" r="8" stroke="#4FE0B6" stroke-width="3"></circle>
 <text fill="#F3F3F5" font-size="14" font-weight="600" x="32" y="-2">Briefings</text>
-<text fill="#A9ABB5" font-size="12" x="32" y="16">Inquiry calls and demos</text>
+<text fill="#A3AEC6" font-size="12" x="32" y="16">Inquiry calls and demos</text>
 </g>
 <g transform="translate(0 226)">
-<circle cx="10" cy="0" fill="#F5B83D" r="8"></circle>
-<text fill="#F5B83D" font-size="14" font-weight="600" x="32" y="4">Follow-up invited</text>
+<circle cx="10" cy="0" fill="#4FE0B6" r="8"></circle>
+<text fill="#4FE0B6" font-size="14" font-weight="600" x="32" y="4">Follow-up invited</text>
 </g>
 </g>
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="620" y="344">Illustrative sample</text>
 </g>
 </svg>
-<div aria-hidden="true" class="peek"><b>McKinsey follow-up</b><span>Read case study →</span></div></div><div class="body"><span class="res">McKinsey follow-up</span><span class="t">Analyst relations for early-stage startups</span><span class="go">Read case study →</span></div></a><a class="card" href="pricing-startups.html"><div class="thumb" style="background:#16171D"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
-<rect fill="#16171D" height="360" width="640"></rect>
+<div aria-hidden="true" class="peek"><b>McKinsey follow-up</b><span>Read case study →</span></div></div><div class="body"><span class="res">McKinsey follow-up</span><span class="t">Analyst relations for early-stage startups</span><span class="go">Read case study →</span></div></a><a class="card" href="pricing-startups.html"><div class="thumb" style="background:#0F1729"><svg aria-label="Illustrative sample: three pricing tiers, with the middle tier highlighted" height="100%" preserveaspectratio="xMidYMid slice" role="img" viewbox="0 0 640 360" width="100%" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#0F1729" height="360" width="640"></rect>
 <g font-family="Outfit, Arial, sans-serif">
 <text fill="#F3F3F5" font-size="15" font-weight="600" x="40" y="52">Packaging and pricing</text>
-<text fill="#A9ABB5" font-size="12" x="40" y="72">Tiers built on value metrics and willingness to pay</text>
+<text fill="#A3AEC6" font-size="12" x="40" y="72">Tiers built on value metrics and willingness to pay</text>
 <g transform="translate(40 96)">
 <rect fill="#22232B" height="224" rx="12" width="170"></rect>
 <text fill="#F3F3F5" font-size="14" font-weight="600" x="18" y="32">Starter</text>
-<rect fill="#3A3C46" height="20" rx="5" width="70" x="18" y="48"></rect>
-<g fill="#3A3C46"><rect height="7" rx="3.5" width="120" x="18" y="92"></rect><rect height="7" rx="3.5" width="100" x="18" y="110"></rect><rect height="7" rx="3.5" width="110" x="18" y="128"></rect></g>
+<rect fill="#2A3A5C" height="20" rx="5" width="70" x="18" y="48"></rect>
+<g fill="#2A3A5C"><rect height="7" rx="3.5" width="120" x="18" y="92"></rect><rect height="7" rx="3.5" width="100" x="18" y="110"></rect><rect height="7" rx="3.5" width="110" x="18" y="128"></rect></g>
 <rect fill="none" height="30" rx="6" stroke="#4A4D58" stroke-width="1.5" width="134" x="18" y="178"></rect>
 </g>
 <g transform="translate(235 84)">
 <rect fill="#F3F1EC" height="248" rx="12" width="170"></rect>
-<rect fill="#F5B83D" height="20" rx="10" width="92" x="18" y="16"></rect>
-<text fill="#16171D" font-size="10.5" font-weight="600" text-anchor="middle" x="64" y="30">Most popular</text>
-<text fill="#16171D" font-size="14" font-weight="600" x="18" y="62">Growth</text>
+<rect fill="#4FE0B6" height="20" rx="10" width="92" x="18" y="16"></rect>
+<text fill="#0F1729" font-size="10.5" font-weight="600" text-anchor="middle" x="64" y="30">Most popular</text>
+<text fill="#0F1729" font-size="14" font-weight="600" x="18" y="62">Growth</text>
 <rect fill="#D9D6CF" height="20" rx="5" width="80" x="18" y="76"></rect>
 <g fill="#D9D6CF"><rect height="7" rx="3.5" width="124" x="18" y="120"></rect><rect height="7" rx="3.5" width="110" x="18" y="138"></rect><rect height="7" rx="3.5" width="118" x="18" y="156"></rect><rect height="7" rx="3.5" width="96" x="18" y="174"></rect></g>
-<rect fill="#16171D" height="30" rx="6" width="134" x="18" y="202"></rect>
+<rect fill="#0F1729" height="30" rx="6" width="134" x="18" y="202"></rect>
 </g>
 <g transform="translate(430 96)">
 <rect fill="#22232B" height="224" rx="12" width="170"></rect>
 <text fill="#F3F3F5" font-size="14" font-weight="600" x="18" y="32">Enterprise</text>
-<rect fill="#3A3C46" height="20" rx="5" width="90" x="18" y="48"></rect>
-<g fill="#3A3C46"><rect height="7" rx="3.5" width="124" x="18" y="92"></rect><rect height="7" rx="3.5" width="108" x="18" y="110"></rect><rect height="7" rx="3.5" width="116" x="18" y="128"></rect><rect height="7" rx="3.5" width="92" x="18" y="146"></rect></g>
+<rect fill="#2A3A5C" height="20" rx="5" width="90" x="18" y="48"></rect>
+<g fill="#2A3A5C"><rect height="7" rx="3.5" width="124" x="18" y="92"></rect><rect height="7" rx="3.5" width="108" x="18" y="110"></rect><rect height="7" rx="3.5" width="116" x="18" y="128"></rect><rect height="7" rx="3.5" width="92" x="18" y="146"></rect></g>
 <rect fill="none" height="30" rx="6" stroke="#4A4D58" stroke-width="1.5" width="134" x="18" y="178"></rect>
 </g>
 <text fill="#6B6E78" font-size="10" text-anchor="end" x="620" y="350">Illustrative sample</text>
